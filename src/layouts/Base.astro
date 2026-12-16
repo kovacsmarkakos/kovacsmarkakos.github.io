@@ -7,8 +7,9 @@ import Footer from '../components/Footer.astro'
 interface Props {
   title: string
   home?: boolean
+  bare?: boolean // no header, footer or skip link (the 404 page)
 }
-const { title, home = false } = Astro.props
+const { title, home = false, bare = false } = Astro.props
 ---
 
 <!doctype html>
@@ -23,14 +24,24 @@ const { title, home = false } = Astro.props
     <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />
   </head>
   <body>
-    <a href="#top" class="sr-only z-[10000] bg-white px-4 py-3 text-[15px] focus:not-sr-only focus:fixed focus:top-4 focus:left-4">Skip to content</a>
-    <div class="flex min-h-dvh flex-col desktop:flex-row desktop:items-start">
-      <Header home={home} />
-      <main id="top" tabindex="-1" class="flex w-full min-w-px flex-col overflow-clip desktop:flex-1 desktop:self-stretch">
+    {
+      bare ? (
         <slot />
-        <Footer />
-      </main>
-    </div>
-    <script src="../scripts/appear.ts"></script>
+      ) : (
+        <>
+          <a href="#top" class="sr-only z-[10000] bg-white px-4 py-3 text-[15px] focus:not-sr-only focus:fixed focus:top-4 focus:left-4">
+            Skip to content
+          </a>
+          <div class="flex min-h-dvh flex-col desktop:flex-row desktop:items-start">
+            <Header home={home} />
+            <main id="top" tabindex="-1" class="flex w-full min-w-px flex-col overflow-clip desktop:flex-1 desktop:self-stretch">
+              <slot />
+              <Footer />
+            </main>
+          </div>
+          <script src="../scripts/appear.ts"></script>
+        </>
+      )
+    }
   </body>
 </html>
