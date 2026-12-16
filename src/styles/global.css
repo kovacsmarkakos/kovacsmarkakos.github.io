@@ -1,0 +1,100 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Rethink Sans';
+  src: url('../assets/fonts/rethink-sans.woff2') format('woff2');
+  font-weight: 400 800;
+  font-display: block;
+}
+
+/* Two glyphs (⇗ ⇑) from Noto Sans Math; Rethink Sans has no arrows. */
+@font-face {
+  font-family: 'Arrows';
+  src: url('../assets/fonts/arrows.woff2') format('woff2');
+  unicode-range: U+21D1, U+21D7;
+  font-display: block;
+}
+
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-tablet: 800px;
+  --breakpoint-desktop: 1280px;
+
+  --font-sans: 'Rethink Sans', 'Arrows', sans-serif;
+
+  --color-muted: #575757;
+  --color-accent: #f44e00;
+  --color-rule: #0000001a;
+  --color-tag: #f4f4f4;
+  --color-panel: #e0e0e0;
+  --color-cream: #faf9f6;
+}
+
+/* Line heights snap to whole pixels, as in the original design. */
+@utility lh-110 {
+  line-height: round(nearest, 1.1em, 1px);
+}
+
+@utility lh-120 {
+  line-height: round(nearest, 1.2em, 1px);
+}
+
+/* Body copy: 16px grey, 18px on desktop. */
+@utility copy {
+  font-size: 16px;
+  line-height: round(nearest, 1.2em, 1px);
+  color: var(--color-muted);
+  @variant desktop {
+    font-size: 18px;
+    letter-spacing: -0.18px;
+  }
+}
+
+/* 1px divider lines drawn inside the box, so they never change the layout. Combine freely. */
+@utility rule-t {
+  --rule-t: inset 0 1px 0 var(--color-rule);
+  box-shadow: var(--rule-t, 0 0 #0000), var(--rule-b, 0 0 #0000), var(--rule-l, 0 0 #0000);
+}
+
+@utility rule-b {
+  --rule-b: inset 0 -1px 0 var(--color-rule);
+  box-shadow: var(--rule-t, 0 0 #0000), var(--rule-b, 0 0 #0000), var(--rule-l, 0 0 #0000);
+}
+
+@utility rule-l {
+  --rule-l: inset 1px 0 0 var(--color-rule);
+  box-shadow: var(--rule-t, 0 0 #0000), var(--rule-b, 0 0 #0000), var(--rule-l, 0 0 #0000);
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-white font-medium text-black;
+  }
+
+  :where(a, button):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

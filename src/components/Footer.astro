@@ -1,0 +1,16 @@
+---
+import LabelLink from './LabelLink.astro'
+import { links } from '../data/site'
+
+const size = 'text-[13px] tracking-[-0.26px] desktop:text-[15px] desktop:tracking-[-0.3px]'
+---
+
+<footer class="w-full pb-8">
+  <div class="flex flex-col items-end gap-8 px-4 pt-10 pb-5 rule-t tablet:flex-row tablet:items-start tablet:gap-4 tablet:px-8 desktop:pb-6">
+    <div class="flex w-full items-center gap-6 tablet:w-auto tablet:min-w-px tablet:flex-1">
+      <LabelLink href={links.email} label="kovacs.mark.akos@gmail.com" mark="⇗" class={size} />
+      <LabelLink href={links.linkedin} label="LinkedIn" mark="⇗" class={size} />
+    </div>
+    <LabelLink href="#top" label="Back to the top" mark="⇑" class={size} />
+  </div>
+</footer>

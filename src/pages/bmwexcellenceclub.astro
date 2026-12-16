@@ -1,0 +1,150 @@
+---
+import Base from '../layouts/Base.astro'
+import Hero from '../components/case/Hero.astro'
+import Intro from '../components/case/Intro.astro'
+import Contents from '../components/case/Contents.astro'
+import Chapter from '../components/case/Chapter.astro'
+import Gallery from '../components/case/Gallery.astro'
+import Panel from '../components/case/Panel.astro'
+import Shot from '../components/case/Shot.astro'
+import Point from '../components/case/Point.astro'
+import Subhead from '../components/case/Subhead.astro'
+import Bullets from '../components/case/Bullets.astro'
+
+import hero from '../assets/images/bmw/hero.png'
+import landingDesktop from '../assets/images/bmw/landing-desktop.png'
+import landingMobile from '../assets/images/bmw/landing-mobile.png'
+import offerDetailDesktop from '../assets/images/bmw/offer-detail-desktop.png'
+import offerDetailMobile from '../assets/images/bmw/offer-detail-mobile.png'
+import accountMobile from '../assets/images/bmw/account-mobile.png'
+import eventsDesktop from '../assets/images/bmw/events-desktop.png'
+import components from '../assets/images/bmw/components.png'
+import headerFooterNavigation from '../assets/images/bmw/header-footer-navigation.png'
+import loginRegisterPasswordReset from '../assets/images/bmw/login-register-password-reset.png'
+---
+
+<Base title="Mark Kovacs Design - BMW Excellence Club">
+  <Hero src={hero} alt="BMW Excellence Club Website Hero" />
+  <Intro title="BMW Excellence Club" live="https://www.bmwexcellenceclub.co.za" />
+  <Contents titles={['Overview', 'The Challenge', 'What I did', 'Design Approach', 'Outcome']} />
+
+  <Chapter number={1} title="Overview">
+    <div class="flex flex-col gap-6">
+      <h3 class="lh-120 text-[15px] font-bold tracking-[-0.15px]">Members-Only Luxury Platform</h3>
+      <div class="lh-120 text-[14px] tracking-[-0.14px] text-muted">
+        <p>Client: BMW Group South Africa</p>
+        <p>Industry: Luxury concierge &amp; lifestyle services</p>
+        <p>Market: South Africa (part of a global programme across selected markets)</p>
+        <p>Platform: Custom invite-only membership site</p>
+        <p>Role: UI/UX Designer</p>
+      </div>
+      <div class="copy">
+        <p>
+          BMW Excellence Club is BMW’s invite-only lifestyle and owners’ programme, offering concierge services, exclusive
+          events, travel experiences, and premium benefits for selected BMW owners.
+        </p>
+        <p class="mt-[1lh]">
+          BMW Group South Africa needed a dedicated digital platform where members could securely access these benefits,
+          explore events, and manage their accounts — all while strictly adhering to BMW’s global CI and design standards.
+        </p>
+      </div>
+    </div>
+  </Chapter>
+
+  <Chapter number={2} title="The Challenge">
+    <div class="copy">
+      <p><span class="text-black">Present</span> a wide range of luxury benefits, offers, and events in a clear, digestible way</p>
+      <p class="mt-[1lh]"><span class="text-black">Create</span> a premium, frictionless experience for an invite-only audience</p>
+      <p class="mt-[1lh]">
+        <span class="text-black">Design</span> both logged-out and logged-in experiences, including full account management
+      </p>
+      <p class="mt-[1lh]">
+        <span class="text-black">Follow</span> BMW’s CI and UX guidelines with no deviation, ensuring full brand consistency
+      </p>
+    </div>
+  </Chapter>
+
+  <Chapter number={3} title="What I did">
+    <p class="copy">I was responsible for the UX and UI design across the entire platform, including:</p>
+
+    <Fragment slot="after">
+      <Gallery title="Designing all page layouts for desktop and mobile">
+        <Panel class="h-[440px] tablet:col-span-5 tablet:h-[480px]">
+          <Shot src={landingDesktop} alt="BMW Excellence Club landing page design, desktop" class="col-span-3 aspect-[1329/4096]" />
+          <Shot src={landingMobile} alt="BMW Excellence Club landing page design, mobile" class="aspect-[249/4096]" />
+        </Panel>
+        <Panel layout="stack" class="h-[440px] tablet:col-span-3 tablet:h-[528px] tablet:self-start desktop:h-[480px]">
+          <Shot src={eventsDesktop} alt="BMW Excellence Club events listing page design, desktop" class="aspect-[1086/4096]" />
+        </Panel>
+        <Panel layout="stack" class="h-[624px] max-tablet:order-1 tablet:col-span-2 tablet:h-[440px] desktop:h-[480px]">
+          <Shot src={accountMobile} alt="BMW Excellence Club member account page design, mobile" class="aspect-[390/2300]" />
+        </Panel>
+        <Panel class="h-[440px] tablet:col-span-6 desktop:h-[480px]">
+          <Shot src={offerDetailDesktop} alt="BMW Excellence Club premium offer detail page design, desktop" class="col-span-3 aspect-[2047/4096]" />
+          <Shot src={offerDetailMobile} alt="BMW Excellence Club offer detail page design, mobile" class="aspect-[321/4096]" />
+        </Panel>
+      </Gallery>
+
+      <Gallery title="Creating a reusable UI component system based strictly on BMW’s CI">
+        <Panel class="tablet:col-span-5 tablet:h-[480px]">
+          <Shot src={components} alt="BMW Excellence Club form and button components" class="col-span-4 aspect-[4096/2776]" />
+        </Panel>
+        <Panel layout="stack" class="tablet:col-span-3">
+          <Shot src={headerFooterNavigation} alt="BMW Excellence Club header, footer and navigation menu designs" class="aspect-[4096/3708]" />
+        </Panel>
+      </Gallery>
+
+      <Gallery title="Designing user flows for: login and registration, account verification, password reset, logged-in member journeys">
+        <Panel class="tablet:col-span-8 desktop:h-[480px]">
+          <Shot src={loginRegisterPasswordReset} alt="BMW Excellence Club login, registration and password reset screens" class="col-span-4 aspect-[2896/3187]" />
+        </Panel>
+      </Gallery>
+    </Fragment>
+  </Chapter>
+
+  <Chapter number={4} title="Design Approach">
+    <div class="flex flex-col gap-10">
+      <Point title="Clear structure over complexity">
+        <p>I focused on modular layouts and strong hierarchy to help members quickly understand:</p>
+        <div class="mt-[1lh]">
+          <Bullets items={['What benefits are available', 'What events are coming up', 'How to take action']} />
+        </div>
+      </Point>
+      <Point title="CI-driven consistency">
+        <p>
+          Every component, spacing rule, and interaction pattern was derived from BMW’s global design language, resulting in
+          a platform that feels unmistakably “BMW” while remaining intuitive.
+        </p>
+      </Point>
+      <Point title="Frictionless membership flows">
+        <p>
+          Authentication and account-related screens were designed to be predictable, clear, and reassuring, reducing
+          friction in a high-value, invite-only experience.
+        </p>
+      </Point>
+    </div>
+  </Chapter>
+
+  <Chapter number={5} title="Outcome" cells class="gap-y-16">
+    <Subhead title="Outcome">
+      <Bullets
+        items={[
+          'A premium, easy-to-use membership platform aligned with BMW’s global brand',
+          'Improved discoverability of benefits, events, and services',
+          'Consistent experience across devices',
+          'A scalable UI system supporting future content and programme expansion',
+        ]}
+      />
+    </Subhead>
+    <Subhead title="What This Project Shows">
+      <Bullets
+        items={[
+          'Ability to design within strict corporate CI systems',
+          'Strong attention to detail and consistency',
+          'Experience designing complex, authenticated platforms',
+          'Clear UX thinking applied to luxury digital products',
+        ]}
+      />
+    </Subhead>
+  </Chapter>
+</Base>

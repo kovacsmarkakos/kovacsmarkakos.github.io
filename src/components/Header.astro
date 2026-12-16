@@ -1,0 +1,73 @@
+---
+// Site navigation. One element, three layouts:
+// - mobile: a "Menu" bar that opens a panel (absolute on the home page, fixed on case studies)
+// - tablet: a fixed two-row bar across the top
+// - desktop: a sticky 250px column on the left
+import ContactLinks from './ContactLinks.astro'
+import LabelLink from './LabelLink.astro'
+import { sections } from '../data/site'
+
+interface Props {
+  home?: boolean
+}
+const { home = false } = Astro.props
+---
+
+<header
+  data-menu
+  class:list={[
+    'group inset-x-0 top-0 z-[9999] bg-white px-4 text-[13px] tracking-[-0.26px]',
+    home ? 'absolute' : 'fixed',
+    'tablet:fixed tablet:grid tablet:grid-cols-[auto_1fr] tablet:gap-x-2 tablet:px-8 tablet:rule-b',
+    'desktop:sticky desktop:flex desktop:w-[250px] desktop:shrink-0 desktop:flex-col desktop:gap-6 desktop:px-0 desktop:pb-[30px] desktop:[--rule-b:0_0_#0000]',
+  ]}
+>
+  <div class="flex h-12 items-center justify-between tablet:contents desktop:flex desktop:h-auto desktop:flex-col desktop:items-start desktop:py-[30px] desktop:pr-5 desktop:pl-8 desktop:rule-b">
+    <a
+      href="/"
+      class="inline-flex min-h-11 items-center leading-4 font-bold tracking-normal tablet:min-h-0 tablet:py-[14px] tablet:text-[14px] tablet:leading-5 desktop:p-0"
+      >Mark Kovacs Design</a
+    >
+    <button type="button" aria-expanded="false" aria-controls="mobile-menu" class="min-h-11 min-w-11 cursor-pointer text-right leading-4 tablet:hidden">Menu</button>
+  </div>
+  <nav
+    id="mobile-menu"
+    aria-label="Main navigation"
+    class="hidden flex-col gap-6 py-6 group-data-open:flex tablet:contents"
+  >
+    <ol class="flex flex-col items-start gap-3 pb-6 rule-b tablet:col-span-2 tablet:row-start-2 tablet:flex-row tablet:items-center tablet:gap-8 tablet:py-[14px] tablet:rule-t tablet:[--rule-b:0_0_#0000] desktop:flex-col desktop:items-start desktop:gap-3 desktop:pt-0 desktop:pr-5 desktop:pb-[30px] desktop:pl-8 desktop:rule-b desktop:[--rule-t:0_0_#0000]">
+      {
+        sections.map(({ label, id }, index) => (
+          <li>
+            <LabelLink href={home ? `#${id}` : `/#${id}`} label={label} mark={`0${index + 1}`} class="text-[13px] tracking-[-0.26px] desktop:text-[15px] desktop:tracking-[-0.3px]" />
+          </li>
+        ))
+      }
+    </ol>
+    <ContactLinks
+      underline="from-tablet"
+      class="tablet:row-start-1 tablet:col-start-2 tablet:flex-row tablet:items-center tablet:justify-end tablet:py-[14px] desktop:flex-col desktop:items-start desktop:py-0 desktop:pr-5 desktop:pl-8"
+    />
+  </nav>
+</header>
+
+<script>
+  // Mobile menu: toggle, close on Escape (returning focus to the button) and after following a link.
+  const header = document.querySelector<HTMLElement>('[data-menu]')!
+  const button = header.querySelector('button')!
+  const setOpen = (open: boolean) => {
+    header.toggleAttribute('data-open', open)
+    button.setAttribute('aria-expanded', String(open))
+    button.textContent = open ? 'Close' : 'Menu'
+  }
+  button.addEventListener('click', () => setOpen(!header.hasAttribute('data-open')))
+  header.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && header.hasAttribute('data-open')) {
+      setOpen(false)
+      button.focus()
+    }
+  })
+  header.querySelector('nav')!.addEventListener('click', (event) => {
+    if (event.target instanceof Element && event.target.closest('a')) setOpen(false)
+  })
+</script>

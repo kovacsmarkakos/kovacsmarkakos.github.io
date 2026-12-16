@@ -1,0 +1,47 @@
+---
+import '../styles/global.css'
+import font from '../assets/fonts/rethink-sans.woff2?url'
+import Header from '../components/Header.astro'
+import Footer from '../components/Footer.astro'
+
+interface Props {
+  title: string
+  home?: boolean
+  bare?: boolean // no header, footer or skip link (the 404 page)
+}
+const { title, home = false, bare = false } = Astro.props
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content="I’m a UI designer who enjoys creating elegant, user-focused interfaces that feel both purposeful and refined." />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" href="/favicon.png" />
+    <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />
+  </head>
+  <body>
+    {
+      bare ? (
+        <slot />
+      ) : (
+        <>
+          <a href="#top" class="sr-only z-[10000] bg-white px-4 py-3 text-[15px] focus:not-sr-only focus:fixed focus:top-4 focus:left-4">
+            Skip to content
+          </a>
+          <div class="flex min-h-dvh flex-col desktop:flex-row desktop:items-start">
+            <Header home={home} />
+            <main id="top" tabindex="-1" class="flex w-full min-w-px flex-col overflow-clip desktop:flex-1 desktop:self-stretch">
+              <slot />
+              <Footer />
+            </main>
+          </div>
+          <script src="../scripts/appear.ts"></script>
+        </>
+      )
+    }
+  </body>
+</html>

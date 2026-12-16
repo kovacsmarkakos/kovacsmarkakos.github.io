@@ -1,0 +1,33 @@
+---
+import Icon from './Icon.astro'
+import { links } from '../data/site'
+
+interface Props {
+  // The CV link is always underlined, except in the mobile menu where it underlines on hover.
+  underline?: 'always' | 'from-tablet'
+  class?: string
+}
+const { underline = 'always', class: className } = Astro.props
+---
+
+<div class:list={['flex flex-col items-start gap-6 text-[13px] tracking-[-0.26px] desktop:text-[15px] desktop:tracking-[-0.3px]', className]}>
+  <a
+    href={links.cv}
+    target="_blank"
+    rel="noopener noreferrer"
+    class:list={[
+      'lh-120 whitespace-nowrap text-muted decoration-from-font [text-underline-position:from-font]',
+      underline === 'always' ? 'underline' : 'hover:underline tablet:underline',
+    ]}
+  >
+    Download my CV<span class="sr-only"> (opens in new tab)</span>
+  </a>
+  <div class="flex items-start gap-6">
+    <a href={links.linkedin} target="_blank" rel="noopener noreferrer" class="flex items-center gap-1">
+      <Icon name="linkedin" /><span class="lh-120 whitespace-nowrap">LinkedIn</span><span class="sr-only"> (opens in new tab)</span>
+    </a>
+    <a href={links.email} target="_blank" rel="noopener noreferrer" class="flex items-center gap-1">
+      <Icon name="email" /><span class="lh-120 whitespace-nowrap">Email</span>
+    </a>
+  </div>
+</div>

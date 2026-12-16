@@ -1,0 +1,12 @@
+---
+// One of the two columns under "05 Outcome".
+interface Props {
+  title: string
+}
+const { title } = Astro.props
+---
+
+<div class="flex flex-col gap-8 self-start tablet:col-span-4 tablet:row-start-2">
+  <h3 class="lh-120 text-[22px] font-semibold tracking-[-0.22px]">{title}</h3>
+  <div class="copy"><slot /></div>
+</div>

@@ -1,0 +1,171 @@
+---
+import Base from '../layouts/Base.astro'
+import Hero from '../components/case/Hero.astro'
+import Intro from '../components/case/Intro.astro'
+import Contents from '../components/case/Contents.astro'
+import Chapter from '../components/case/Chapter.astro'
+import Gallery from '../components/case/Gallery.astro'
+import Panel from '../components/case/Panel.astro'
+import Shot from '../components/case/Shot.astro'
+import Point from '../components/case/Point.astro'
+import Subhead from '../components/case/Subhead.astro'
+import Bullets from '../components/case/Bullets.astro'
+
+import hero from '../assets/images/bramley/hero.png'
+import homeDesktop from '../assets/images/bramley/home-desktop.png'
+import homeMobile from '../assets/images/bramley/home-mobile.png'
+import productDesktop from '../assets/images/bramley/product-desktop.png'
+import productMobile from '../assets/images/bramley/product-mobile.png'
+import collectionDesktop from '../assets/images/bramley/collection-desktop.png'
+import storeLocatorMobile from '../assets/images/bramley/store-locator-mobile.png'
+import tradeHomeDesktop from '../assets/images/bramley/trade-home-desktop.png'
+import tradeHomeMobile from '../assets/images/bramley/trade-home-mobile.png'
+import tradeDashboardDesktop from '../assets/images/bramley/trade-dashboard-desktop.png'
+import tradeOrderingDesktop from '../assets/images/bramley/trade-ordering-desktop.png'
+import tradeOrderListDesktop from '../assets/images/bramley/trade-order-list-desktop.png'
+
+const decisions = [
+  'Keep the logo, rebuild the rest. Carrying the existing logo over kept the brand recognisable while the new visual language freshened everything around it.',
+  "Make the artwork part of the interface. The in-house illustrations aren't decoration only. They shape layouts and emails, which gives the store its handmade character.",
+  'Put reordering first. Since the audience is loyal, I focused on getting customers back to the products they already love, with subscriptions at the centre.',
+  'Give trade buyers their own site. Wholesale buyers need different things from shoppers. A separate site lets each audience get a clean, focused experience.',
+]
+---
+
+<Base title="Mark Kovacs Design - Bramley">
+  <Hero src={hero} alt="Bramley Website Hero" />
+  <Intro title="Bramley" live="https://www.bramleyproducts.co.uk/" />
+  <Contents titles={['Overview', 'The Challenge', 'What I did', 'Key Design Decisions', 'Outcome & Reflection']} />
+
+  <Chapter number={1} title="Overview">
+    <div class="flex flex-col gap-6">
+      <h3 class="lh-120 text-[15px] font-bold tracking-[-0.15px]">
+        A warmer, easier-to-shop store for a loyal customer base, plus a dedicated trade site
+      </h3>
+      <div class="lh-120 text-[14px] tracking-[-0.14px] text-muted">
+        <p>Client: Bramley</p>
+        <p>Industry: Bath, body &amp; skincare</p>
+        <p>Market: United Kingdom</p>
+        <p>Platform: Shopify</p>
+        <p>Role: UI/UX Designer</p>
+      </div>
+      <div class="copy">
+        <p>
+          Bramley is a UK bath, body and skincare brand, female-founded and independent, with products made in the British
+          countryside. The brand has a warm, calm voice and a strong sustainability story, including refillable products
+          and compostable refill pouches.
+        </p>
+        <p class="mt-[1lh]">
+          Bramley asked for a full redesign of its online store, with new features and a better experience to lift
+          conversion. The project also included a separate site for its wholesale business.
+        </p>
+      </div>
+    </div>
+  </Chapter>
+
+  <Chapter number={2} title="The Challenge">
+    <div class="copy">
+      <p>
+        Bramley already had loyal local customers who loved the products. The challenge was to keep that loyalty and make
+        buying easier, not to start over.
+      </p>
+      <p class="mt-[1lh]">
+        <span class="text-black">Keep</span> the brand's warmth and handmade feel in a modern, conversion-focused store
+      </p>
+      <p class="mt-[1lh]"><span class="text-black">Make</span> reordering favourites quick for returning customers</p>
+      <p class="mt-[1lh]">
+        <span class="text-black">Add</span> a subscription option so customers choose how often products arrive
+      </p>
+      <p class="mt-[1lh]"><span class="text-black">Serve</span> hotels, spas and other trade buyers with a site built for them</p>
+    </div>
+  </Chapter>
+
+  <Chapter number={3} title="What I did">
+    <p class="copy">I was responsible for the UX and UI design across the entire platform, including:</p>
+
+    <Fragment slot="after">
+      <Gallery title="Redesigned the full Shopify store with complete creative freedom.">
+        <Panel class="h-[440px] tablet:col-span-5 tablet:h-[480px]">
+          <Shot src={homeDesktop} alt="Bramley homepage design, desktop" class="col-span-3 aspect-[1251/4096]" />
+          <Shot src={homeMobile} alt="Bramley homepage design, mobile" class="aspect-[569/4096]" />
+        </Panel>
+        <Panel layout="stack" class="h-[440px] tablet:col-span-3 tablet:h-[480px]">
+          <Shot src={collectionDesktop} alt="Bramley collection page with product grid, desktop" class="aspect-[1326/4096]" />
+        </Panel>
+        <Panel layout="stack" class="h-[624px] max-tablet:order-1 tablet:col-span-2 tablet:h-[440px] desktop:h-[480px]">
+          <Shot src={storeLocatorMobile} alt="Bramley store locator page design, mobile" class="aspect-[780/3672]" />
+        </Panel>
+        <Panel class="h-[440px] tablet:col-span-6 desktop:h-[480px]">
+          <Shot src={productDesktop} alt="Bramley product page design, desktop" class="col-span-3 aspect-[1798/4096]" />
+          <Shot src={productMobile} alt="Bramley product page design, mobile" class="aspect-[358/4096]" />
+        </Panel>
+      </Gallery>
+
+      <Gallery
+        title="Designed Bramley for Business, a separate trade site. Designed the trade account login and ordering pages. Business customers log in to a trade account and order from a basket."
+      >
+        <Panel class="h-[480px] tablet:col-span-4">
+          <Shot src={tradeHomeDesktop} alt="Bramley for Business trade homepage design, desktop" class="col-span-3 aspect-[2746/4096]" />
+          <Shot src={tradeHomeMobile} alt="Bramley for Business trade homepage design, mobile" class="aspect-[510/4096]" />
+        </Panel>
+        <Panel layout="stack" class="tablet:col-span-4 tablet:h-[480px]">
+          <Shot src={tradeDashboardDesktop} alt="Bramley for Business account dashboard, desktop" class="aspect-[3840/3160]" />
+        </Panel>
+      </Gallery>
+
+      <Gallery title="Kept the brand's look but made the layout simpler and more practical for buyers placing repeat orders.">
+        <Panel class="tablet:col-span-8 tablet:h-[480px]" inner="grid grid-cols-8 content-start gap-4 p-4 tablet:gap-8 tablet:p-8">
+          <Shot
+            src={tradeOrderingDesktop}
+            alt="Bramley for Business trade ordering page with product grid, desktop"
+            class="col-span-4 aspect-[2402/4096]"
+          />
+          <Shot src={tradeOrderListDesktop} alt="Bramley for Business order list, desktop" class="col-span-4 col-start-5 aspect-[2880/2240]" />
+        </Panel>
+      </Gallery>
+    </Fragment>
+  </Chapter>
+
+  <Chapter number={4} title="Key Design Decisions">
+    <div class="flex flex-col gap-10">
+      <ul class="text-[14px] leading-[17px] tracking-[-0.14px] text-muted">
+        {decisions.map((item, index) => <li class:list={['ms-[21px] list-disc', index > 0 && 'mt-[17px]']}><span class="font-bold">{item}</span></li>)}
+      </ul>
+      <Point title="Why a business portal makes sense">
+        <p class="desktop:pr-px">
+          For a brand like Bramley, a trade portal turns scattered emails and phone calls into a repeatable ordering
+          process. It lets buyers see trade formats and pricing after login and reorder quickly. It also supports the
+          personal, partner-style service the brand wants to keep offering businesses. The consumer store stays focused
+          on retail customers.
+        </p>
+      </Point>
+      <Point title="What makes trade design hard">
+        <p>
+          Trade buyers are repeat, task-driven users who care about speed, accuracy and predictability more than
+          inspiration. The designer has to keep the brand's character while making large catalogues, bulk quantities and
+          repeat orders easy to handle. Getting that balance right is the hard part.
+        </p>
+      </Point>
+    </div>
+  </Chapter>
+
+  <Chapter number={5} title="Outcome & Reflection" cells class="gap-y-16">
+    <Subhead title="Outcome">
+      <Bullets
+        items={[
+          'A full redesign of the Bramley Shopify store with a new look, a subscription option and matching email templates',
+          'A separate trade site for wholesale customers',
+          "A visual system built around the brand's own illustrations, created in close collaboration with its in-house designer",
+        ]}
+      />
+    </Subhead>
+    <Subhead title="Reflection">
+      <p>
+        This project taught me how to keep a brand's handmade character while designing for conversion. Working directly
+        with Bramley's graphic designer showed me how much stronger a brand feels when illustration and interface are
+        designed together. Designing two sites for two different audiences also showed me that shoppers and trade buyers
+        need different things from the same brand.
+      </p>
+    </Subhead>
+  </Chapter>
+</Base>

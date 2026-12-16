@@ -1,43 +1,71 @@
-# Mark Kovacs Design — portable portfolio
+# Mark Kovacs Design — portfolio
 
-This is the working React 19, Vite 8, TypeScript and Tailwind CSS 4 rebuild of the Figma Sites portfolio. It runs independently of Figma Make. Assets and fonts are local in `public/assets/`; there are no secrets, backend services or CMS dependencies. The files in `reference/` are for comparison only and are not served by the production build. `reference/AGENTS.md` applies to the original archive, not to everyday development in this portable repo.
+A static portfolio site built with [Astro](https://astro.build) and [Tailwind CSS 4](https://tailwindcss.com). Every page is plain HTML and CSS with one responsive layout; the only JavaScript is two small inline scripts (the mobile menu and the scroll-in animation). There is no backend, CMS or secret.
 
 ## Get started
 
-Use Node.js 22.12 or newer within Node 22 and pnpm 10.34.3 (also listed in `.mise.toml`). From this folder:
+Use Node.js 22 (22.23.4 or newer) and pnpm 10.34.3, as listed in `.mise.toml`. From this folder:
 
 ```bash
 pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-Open the URL printed by Vite. For Claude Code, run `claude` from this folder and paste `START-HERE-PROMPT.md`. Claude Code also reads `CLAUDE.md` automatically.
+Before committing, check types and build:
 
 ```bash
-pnpm exec tsc --noEmit
-pnpm build
-pnpm preview
+pnpm check && pnpm build
+pnpm preview   # serves dist/ on http://localhost:4321
 ```
+
+## Layout of the code
+
+| Path | What it holds |
+| --- | --- |
+| `src/pages/` | One file per route: `index`, `ormondejayne`, `bmwexcellenceclub`, `bramley`, plus `404`. |
+| `src/layouts/Base.astro` | `<head>`, skip link, header, footer and the scroll-in script. |
+| `src/components/` | Header (with the mobile menu), footer, contact links, home sections and project cards. |
+| `src/components/case/` | The shared case-study parts: hero, intro, contents, numbered chapters, galleries, panels and screenshots. |
+| `src/data/site.ts` | Links (CV, LinkedIn, email), home section ids and case-study chapter ids. |
+| `src/styles/global.css` | Tailwind import, design tokens (colours, breakpoints, font) and a few utilities. |
+| `src/scripts/appear.ts` | Scroll-in animation; skipped for visitors who prefer reduced motion. |
+| `src/assets/` | Source images and the subset web fonts. |
+
+Breakpoints are `tablet` (800 px) and `desktop` (1280 px); below 800 px is the phone layout. A few utilities in `global.css` keep the original design's details:
+
+- `lh-110` / `lh-120`: line heights of 1.1 / 1.2, rounded to whole pixels.
+- `rule-t`, `rule-b`, `rule-l`: 1 px dividers drawn inside the box, so they never move the layout. To drop one at a breakpoint, reset its variable, for example `tablet:[--rule-b:0_0_#0000]`.
+- `copy`: body text (16 px grey, 18 px on desktop).
 
 ## Images
 
-The original full-size PNGs live in `source-images/` and are not served. The site serves an AVIF copy of each (`public/assets/<name>.avif`, colour kept at full resolution so UI edges stay crisp), at most 1600 px wide (2560 px for the case-study heroes), the same file on every screen size. Images below the hero load lazily. To add or replace an image, put the PNG in `source-images/` and regenerate (needs [uv](https://docs.astral.sh/uv/)):
+Put the original PNG in `src/assets/images/<page>/` and import it in the page. At build time Astro writes one AVIF per image (quality 80, full colour resolution so UI edges stay crisp), at most 1600 px wide or 2560 px for case-study heroes. `src/components/Img.astro` sets these limits. Images below the hero load lazily.
+
+## Fonts
+
+Only Rethink Sans is used, plus two arrow glyphs (⇗ ⇑) from Noto Sans Math. Both are subset to WOFF2 from the originals in `source-fonts/`. If the copy gains characters outside Latin-1 and the usual quotes and dashes, add them to `scripts/subset-fonts.py` and re-run it:
 
 ```bash
-uv run --no-project --with pillow python scripts/optimize-images.py
+uv run --no-project --with fonttools --with brotli python scripts/subset-fonts.py
 ```
 
-Then reference it in the page as `/assets/<name>.avif` with `loading="lazy" decoding="async"`.
+## Visual diff
+
+`scripts/visual-diff.mjs` screenshots every page at 375, 600, 800, 1024, 1280 and 1440 px in the installed Microsoft Edge, and compares two runs pixel by pixel, along with the visible text, links and ids:
+
+```bash
+node scripts/visual-diff.mjs capture http://localhost:4321 ../shots/before
+# make changes, rebuild, preview
+node scripts/visual-diff.mjs capture http://localhost:4321 ../shots/after
+node scripts/visual-diff.mjs compare ../shots/before ../shots/after ../shots/diff
+```
+
+Set `PAGES=home,bramley` to capture only some pages. Keep the screenshots outside the repository.
 
 ## Deploy
 
-Deploy `dist/` at the origin root. Configure the static host to serve `index.html` for non-file paths, so a fresh visit to a case-study URL works. The source preserves the original `noindex, nofollow`; change that only if you intend the public site to be indexed.
+Deploy `dist/` at the origin root on any static host. Each route is its own HTML file (`/bramley` is `bramley.html`), so direct visits work without a single-page-app fallback; the host should serve `404.html` for unknown paths. The pages keep the original `noindex, nofollow`; change that only if you want the site indexed.
 
-| Page | Route | Desktop / tablet / mobile reference nodes |
-| --- | --- | --- |
-| Home | `/` | `1:323` / `1:637` / `1:951` |
-| Ormonde Jayne | `/ormondejayne` | `12:139` / `12:451` / `12:763` |
-| BMW Excellence Club | `/bmwexcellenceclub` | `73:298` / `73:391` / `73:484` |
-| Bramley | `/bramley` | `2017:3831` / `2017:3914` / `2017:3997` |
+## Design references
 
-Use the PNG and layout JSON paths in `reference/manifest.json` (relative to `reference/`). That manifest describes the source archive; only the design references and original guidance are included here, not the original generated TSX or CMS/site serialization. The working implementation is under `src/`. Keep the original archive separately if you need the raw Sites data later.
+`reference/designs/` holds the original Figma Sites screenshots and layout trees at 375, 800 and 1280 px, and `reference/manifest.json` maps them to pages. They are for comparison only and are not served.

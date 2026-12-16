@@ -1,0 +1,35 @@
+---
+// "Contents" list linking to the five chapters.
+import { chapterIds } from '../../data/site'
+
+interface Props {
+  titles: string[]
+}
+const { titles } = Astro.props
+---
+
+<section aria-label="Table of contents" class="w-full rule-t desktop:rule-l">
+  <div class="flex flex-col items-center px-5 pt-8 pb-20 tablet:px-8 desktop:pb-[120px]">
+    <div class="grid w-full max-w-[1280px] grid-cols-1 gap-8 tablet:grid-cols-8">
+      <h2 class="self-start lh-120 text-[24px] tracking-[-0.48px] tablet:col-span-4 tablet:text-[26px] tablet:tracking-[-0.52px] desktop:text-[30px] desktop:tracking-[-0.6px]">
+        Contents
+      </h2>
+      <ol class="flex flex-col items-start gap-[10px] self-start overflow-clip tablet:col-span-4">
+        {
+          titles.map((title, index) => (
+            <li class="w-full">
+              <a href={`#${chapterIds[index]}`} class="group block">
+                <span class="flex items-start gap-1.5 text-[24px] leading-[29px] tracking-[-0.02em] [word-break:break-word] tablet:text-[26px] tablet:leading-[31px] desktop:text-[30px] desktop:leading-[36px]">
+                  <span class="w-7 shrink-0 text-muted group-hover:text-accent group-focus-visible:text-accent tablet:w-[31px] desktop:w-[35px]">
+                    0{index + 1}
+                  </span>
+                  <span class="group-hover:text-muted group-focus-visible:text-muted">{title}</span>
+                </span>
+              </a>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </div>
+</section>

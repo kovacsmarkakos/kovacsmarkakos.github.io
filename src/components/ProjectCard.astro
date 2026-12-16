@@ -1,0 +1,63 @@
+---
+// A work entry on the home page: a framed mockup over a painted backdrop, then the description,
+// tags and links. Image left / text right from tablet up; stacked on phones.
+import type { ImageMetadata } from 'astro'
+import Img from './Img.astro'
+import LabelLink from './LabelLink.astro'
+
+interface Props {
+  title: string
+  href: string
+  live: string
+  description: string
+  tags: string[]
+  backdrop: ImageMetadata
+  mockup: ImageMetadata
+  mockupAlt: string
+  crop: string // vertical crop of the mockup inside its frame
+  aspect?: string // frame aspect ratio classes
+  gap?: string // vertical gap between image and text on phones
+}
+const {
+  title,
+  href,
+  live,
+  description,
+  tags,
+  backdrop,
+  mockup,
+  mockupAlt,
+  crop,
+  aspect = 'aspect-[467/286.8846435546875]',
+  gap = 'gap-y-8',
+} = Astro.props
+const size = 'text-[13px] tracking-[-0.26px] desktop:text-[15px] desktop:tracking-[-0.3px]'
+---
+
+<div data-appear="160" class:list={['grid w-full max-w-[1280px] grid-cols-1 gap-x-8 pt-8 tablet:grid-cols-8 tablet:gap-y-8 tablet:pt-16', gap]}>
+  <a href={href} aria-label={`View the ${title} case study`} class:list={['relative min-h-0 overflow-clip tablet:col-span-4', aspect]}>
+    <Img src={backdrop} alt="" class="absolute inset-0 size-full max-w-none object-cover" />
+    <span class="absolute inset-0 bg-black/10"></span>
+    <span class="relative block px-6 pt-6 desktop:px-8 desktop:pt-8">
+      <span class="relative block aspect-[467/295.36260986328125] rounded-t-[2px]">
+        <span class="absolute inset-0 overflow-hidden rounded-t-[2px]">
+          <Img src={mockup} alt={mockupAlt} class={`absolute left-0 w-full max-w-none ${crop}`} />
+        </span>
+        <span class="absolute -inset-px rounded-t-[3px] border border-[#2d2d2d33] shadow-[0px_2px_25px_0px_#10101033]"></span>
+      </span>
+    </span>
+  </a>
+  <div class="flex flex-col items-start gap-6 tablet:col-span-4 tablet:pt-2 desktop:gap-8 desktop:pt-4">
+    <div class="flex w-full flex-col gap-4 tablet:gap-2 desktop:gap-4">
+      <h3 class="lh-120 text-[24px] tracking-[-0.48px] tablet:text-[26px] tablet:tracking-[-0.52px] desktop:text-[30px] desktop:tracking-[-0.6px]">{title}</h3>
+      <p class="lh-120 text-[14px] tracking-[-0.14px] text-muted">{description}</p>
+      <ul class="flex flex-wrap gap-2">
+        {tags.map((tag) => <li class="bg-tag px-1.5 py-1 lh-120 text-[14px] tracking-[-0.14px] whitespace-nowrap">{tag}</li>)}
+      </ul>
+    </div>
+    <div class="flex items-start gap-6">
+      <LabelLink href={href} label="View work" mark="+" class={size} />
+      <LabelLink href={live} label="Visit live" mark="⇗" class={size} />
+    </div>
+  </div>
+</div>

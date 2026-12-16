@@ -1,0 +1,170 @@
+---
+import Base from '../layouts/Base.astro'
+import Hero from '../components/case/Hero.astro'
+import Intro from '../components/case/Intro.astro'
+import Contents from '../components/case/Contents.astro'
+import Chapter from '../components/case/Chapter.astro'
+import Gallery from '../components/case/Gallery.astro'
+import Panel from '../components/case/Panel.astro'
+import Shot from '../components/case/Shot.astro'
+import Point from '../components/case/Point.astro'
+import Subhead from '../components/case/Subhead.astro'
+import Bullets from '../components/case/Bullets.astro'
+
+import hero from '../assets/images/ormondejayne/hero.png'
+import homeDesktop from '../assets/images/ormondejayne/home-desktop.png'
+import homeMobile from '../assets/images/ormondejayne/home-mobile.png'
+import productDesktop from '../assets/images/ormondejayne/product-desktop.png'
+import productMobile from '../assets/images/ormondejayne/product-mobile.png'
+import collectionMobile from '../assets/images/ormondejayne/collection-mobile.png'
+import cartDesktop from '../assets/images/ormondejayne/cart-desktop.png'
+import headerFooterNavigation from '../assets/images/ormondejayne/header-footer-navigation.png'
+import buttonsAndCards from '../assets/images/ormondejayne/buttons-and-cards.png'
+import logo from '../assets/images/ormondejayne/logo.png'
+import colourPalette from '../assets/images/ormondejayne/colour-palette.png'
+import typography from '../assets/images/ormondejayne/typography.png'
+import engravingGiftModalDesktop from '../assets/images/ormondejayne/engraving-gift-modal-desktop.png'
+import engravingGiftModalMobile from '../assets/images/ormondejayne/engraving-gift-modal-mobile.png'
+import bookingModalDesktop from '../assets/images/ormondejayne/booking-modal-desktop.png'
+---
+
+<Base title="Mark Kovacs Design - Ormonde Jayne">
+  <Hero src={hero} alt="Ormonde Jayne Website Hero" />
+  <Intro title="Ormonde Jayne" live="https://www.ormondejayne.com" />
+  <Contents titles={['Overview', 'The Challenge', 'What I did', 'Key Design Decisions', 'Outcome & Reflection']} />
+
+  <Chapter number={1} title="Overview">
+    <div class="flex flex-col gap-6">
+      <h3 class="lh-120 text-[15px] font-bold tracking-[-0.15px]">Luxury Ecommerce Website Redesign</h3>
+      <div class="lh-120 text-[14px] tracking-[-0.14px] text-muted">
+        <p>Client: Ormonde Jayne, London-based niche perfume house</p>
+        <p>Industry: Luxury ecommerce</p>
+        <p>Market: Global (primarily UK)</p>
+        <p>Platform: Shopify</p>
+        <p>Role: UI Designer</p>
+      </div>
+      <div class="copy">
+        <p>
+          Ormonde Jayne is a London-based niche perfume house with a strong, established brand. The existing website,
+          however, didn’t fully reflect the premium quality of the products or communicate what makes the fragrances
+          unique.
+        </p>
+        <p class="mt-[1lh]">
+          My task was to redesign the ecommerce experience to feel more modern, confident, and distinctly niche, while
+          improving usability and supporting conversion.
+        </p>
+      </div>
+    </div>
+  </Chapter>
+
+  <Chapter number={2} title="The Challenge">
+    <div class="copy">
+      <p><span class="text-black">The website</span> felt visually bland compared to the strength of the brand.</p>
+      <p class="mt-[1lh]">
+        <span class="text-black">Brand guidelines</span> were mainly created for offline use and needed digital interpretation.
+      </p>
+      <p class="mt-[1lh]">
+        <span class="text-black">Key services</span> like gifting and engraving were split across separate user journeys.
+      </p>
+      <p class="mt-[1lh]">
+        <span class="text-black">Product information</span> around ingredients, strength, and longevity wasn’t easy to
+        understand for new customers
+      </p>
+    </div>
+  </Chapter>
+
+  <Chapter number={3} title="What I did">
+    <p class="copy">As the UI designer on the project, I was responsible for:</p>
+
+    <Fragment slot="after">
+      <Gallery title="Designing all key pages in desktop and mobile, with clear responsive behaviour">
+        <Panel class="h-[440px] tablet:col-span-5 tablet:h-[480px]">
+          <Shot src={homeDesktop} alt="Ormonde Jayne homepage design, desktop" class="col-span-3 aspect-[223/902] tablet:aspect-[1013/4096]" />
+          <Shot src={homeMobile} alt="Ormonde Jayne homepage design, mobile" class="aspect-[63.75/913] tablet:aspect-[286/4096]" />
+        </Panel>
+        <Panel layout="stack" class="h-[440px] tablet:col-span-3 tablet:h-auto">
+          <Shot src={cartDesktop} alt="Ormonde Jayne cart page design, desktop" class="aspect-[1440/1723]" />
+        </Panel>
+        <Panel layout="stack" class="h-[744px] max-tablet:order-1 tablet:col-span-2 tablet:h-[440px] desktop:h-[480px]">
+          <Shot src={collectionMobile} alt="Ormonde Jayne collection page design, mobile" class="aspect-[390/2981]" />
+        </Panel>
+        <Panel class="h-[440px] tablet:col-span-6 desktop:h-[480px]">
+          <Shot src={productDesktop} alt="Ormonde Jayne product page design, desktop" class="col-span-3 aspect-[540/1810]" />
+          <Shot src={productMobile} alt="Ormonde Jayne product page design, mobile" class="aspect-[286/4096]" />
+        </Panel>
+      </Gallery>
+
+      <Gallery title="Creating a reusable component library for consistent implementation">
+        <Panel class="tablet:col-span-5 tablet:h-[480px]">
+          <Shot src={headerFooterNavigation} alt="Ormonde Jayne header, footer and navigation components" class="col-span-4 aspect-[4096/3337]" />
+        </Panel>
+        <Panel layout="stack" class="tablet:col-span-3">
+          <Shot src={buttonsAndCards} alt="Ormonde Jayne button and product card components" class="aspect-[1874/2688]" />
+        </Panel>
+      </Gallery>
+
+      <Gallery title="Expanding the brand guidelines into a digital-first style guide">
+        <Panel
+          class="tablet:col-span-8 desktop:h-[928px]"
+          inner="grid grid-cols-1 grid-rows-[repeat(3,fit-content(100%))] gap-4 p-4 tablet:grid-cols-2 tablet:grid-rows-[repeat(2,fit-content(100%))] tablet:gap-8 tablet:p-8 desktop:grid-rows-2"
+        >
+          <Shot src={colourPalette} alt="Ormonde Jayne digital colour palette" class="aspect-[2160/1506] tablet:col-start-1 tablet:row-start-1" />
+          <Shot src={logo} alt="Ormonde Jayne logo on light and dark backgrounds" class="aspect-[2160/1758] tablet:col-start-1 tablet:row-start-2" />
+          <Shot
+            src={typography}
+            alt="Ormonde Jayne digital typography styles"
+            class="aspect-[2160/3402] tablet:col-start-2 tablet:row-span-2 tablet:row-start-1 desktop:row-span-1"
+          />
+        </Panel>
+      </Gallery>
+
+      <Gallery title="Designing new ecommerce features with a strong focus on clarity and conversion">
+        <Panel class="tablet:col-span-5 tablet:h-[480px]">
+          <Shot src={engravingGiftModalDesktop} alt="Ormonde Jayne engraving and gift wrapping modal, desktop" class="col-span-3 aspect-[1440/920]" />
+          <Shot src={engravingGiftModalMobile} alt="Ormonde Jayne engraving and gift wrapping modal, mobile" class="aspect-[390/1500]" />
+        </Panel>
+        <Panel layout="stack" class="tablet:col-span-3">
+          <Shot src={bookingModalDesktop} alt="Ormonde Jayne appointment booking modal with calendar, desktop" class="aspect-[1440/920]" />
+        </Panel>
+      </Gallery>
+    </Fragment>
+  </Chapter>
+
+  <Chapter number={4} title="Key Design Decisions">
+    <div class="flex flex-col gap-10">
+      <Point title="Unified Gifting & Engraving Flow">
+          I redesigned gifting and engraving into a single modal experience where users can select both services
+          together, see a visual preview of the engraving, and edit their choices easily from both the product page and
+          the cart. This simplification led to a significant increase in uptake of both services.
+      </Point>
+      <Point title="Educating Without Overwhelming">
+          I introduced clear, scannable product information including strength and longevity indicators, as well as
+          ingredient-led storytelling integrated into the layout, helping users understand the value of the products
+          without compromising the premium feel.
+      </Point>
+      <Point title="A More Confident Visual Language">
+          Through typography, spacing, and layout, I created a more editorial and luxury feel. Custom components were
+          designed to be reusable across the website, email campaigns, and marketing assets.
+      </Point>
+    </div>
+  </Chapter>
+
+  <Chapter number={5} title="Outcome" cells class="gap-y-16" pad="tablet:pb-[120px] desktop:pb-[230px]">
+    <Subhead title="Outcome">
+      <Bullets
+        items={[
+          'A more premium and distinctive ecommerce experience',
+          'Improved clarity and trust through educational content',
+          'Increased adoption of gifting and engraving services',
+          'A scalable UI system supporting future growth',
+        ]}
+      />
+    </Subhead>
+    <Subhead title="Reflection">
+      <p>
+        This project highlighted the importance of translating strong offline branding into digital experiences and
+        showed how thoughtful UI decisions in high-intent ecommerce moments can directly impact commercial performance.
+      </p>
+    </Subhead>
+  </Chapter>
+</Base>

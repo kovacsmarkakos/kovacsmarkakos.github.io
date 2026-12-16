@@ -1,0 +1,109 @@
+---
+import Base from '../layouts/Base.astro'
+import ContactLinks from '../components/ContactLinks.astro'
+import HomeSection from '../components/HomeSection.astro'
+import ProjectCard from '../components/ProjectCard.astro'
+import mkd from '../assets/images/home/mkd.svg?url'
+import mkdMobile from '../assets/images/home/mkd-mobile.svg?url'
+import ojBackdrop from '../assets/images/home/ormondejayne-backdrop.png'
+import ojMockup from '../assets/images/home/ormondejayne-mockup.png'
+import bmwBackdrop from '../assets/images/home/bmw-backdrop.png'
+import bmwMockup from '../assets/images/home/bmw-mockup.png'
+import bramleyBackdrop from '../assets/images/home/bramley-backdrop.png'
+import bramleyMockup from '../assets/images/home/bramley-mockup.png'
+
+const body = 'lh-120 text-[16px] text-muted desktop:text-[18px] desktop:tracking-[-0.18px]'
+---
+
+<Base title="Mark Kovacs Design" home>
+  <h1 class="sr-only">Mark Kovacs Design</h1>
+
+  <div class="relative h-[292px] w-full bg-cream rule-b tablet:h-[540px] desktop:rule-l">
+    <div class="flex size-full flex-col items-center justify-end overflow-clip px-5 py-8 tablet:p-8">
+      <picture class="w-full max-w-[1280px]">
+        <source media="(min-width: 800px)" srcset={mkd} width="285" height="76" />
+        <img src={mkdMobile} alt="MKD 01" width="201" height="54" class="h-[54px] w-[201px] tablet:h-[76px] tablet:w-[285px]" />
+      </picture>
+    </div>
+  </div>
+
+  <HomeSection id="intro" number="01" title="Intro" wide first>
+    <p class="lh-120 text-[24px] tracking-[-0.48px] tablet:text-[26px] tablet:tracking-[-0.52px] desktop:text-[30px] desktop:tracking-[-0.6px]">
+      I’m a UI designer who enjoys creating elegant, user-focused interfaces that feel both purposeful and refined.
+    </p>
+  </HomeSection>
+
+  <HomeSection id="about" number="02" title="About">
+    <div class="flex flex-col gap-8">
+      <div class={body}>
+        <p>
+          I’m Mark, a UI designer from Hungary with 5 years of experience designing and building digital interfaces. I’ve mainly worked on custom
+          ecommerce websites and membership-based platforms, and I also design a wide range of other interfaces with a focus on clarity, usability,
+          and visual consistency.
+        </p>
+        <p class="mt-[1lh]">
+          With a background in frontend development, I understand how design translates into code, which helps me collaborate effectively with
+          developers and create production-ready UI systems.
+        </p>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h3 class="lh-120 text-[15px] font-bold tracking-[-0.15px]">How I can help</h3>
+        <p class={body}>
+          I design thoughtful, scalable interfaces that support both user needs and business goals. From shaping visual identity and component
+          systems to refining complex user journeys, I help teams turn ideas into polished digital products across web and mobile.
+        </p>
+      </div>
+    </div>
+  </HomeSection>
+
+  <HomeSection id="work" number="03" title="Work" centered>
+    <p class={body}>A selection of projects showcasing my approach to UI design, problem-solving, and creating clear, consistent digital experiences</p>
+    <Fragment slot="after">
+      <ProjectCard
+        title="Ormonde Jayne"
+        href="/ormondejayne"
+        live="https://www.ormondejayne.com"
+        description="A full ecommerce website redesign for Ormonde Jayne, a London-based niche perfume house, focused on modernising the UI, improving usability, and strengthening conversion through clearer storytelling and premium design."
+        tags={['ecommerce', 'ui design', 'shopify', 'website design']}
+        backdrop={ojBackdrop}
+        mockup={ojMockup}
+        mockupAlt="Ormonde Jayne Figma Mockup"
+        crop="top-[-3.51%] h-[153.94%]"
+        aspect="aspect-[335/203.39886474609375] tablet:aspect-[352/214.15081787109375] desktop:aspect-[467/286.8846435546875]"
+        gap="gap-y-6"
+      />
+      <ProjectCard
+        title="BMW Excellence Club"
+        href="/bmwexcellenceclub"
+        live="https://www.bmwexcellenceclub.co.za"
+        description="UX/UI design for BMW Excellence Club, an invite-only lifestyle platform for premium BMW owners, focused on clarity, usability, and absolute consistency with BMW’s global design system."
+        tags={['premium lifestyle', 'UI/UX design', 'custom platform', 'enterprise']}
+        backdrop={bmwBackdrop}
+        mockup={bmwMockup}
+        mockupAlt="BMW Figma Mockup"
+        crop="top-[0.01%] h-[193.2%]"
+      />
+      <ProjectCard
+        title="Bramley"
+        href="/bramley"
+        live="https://www.bramleyproducts.co.uk/"
+        description="UX/UI design for Bramley, a UK skincare brand, covering a Shopify store redesign, a subscription flow and a separate wholesale site, built around the brand's own illustrations."
+        tags={['website design', 'ecommerce', 'UI/UX design', 'shopify', 'subscriptions', 'b2b']}
+        backdrop={bramleyBackdrop}
+        mockup={bramleyMockup}
+        mockupAlt="Bramley Figma Mockup"
+        crop="top-0 h-[267.61%]"
+      />
+    </Fragment>
+  </HomeSection>
+
+  <HomeSection id="contact" number="04" title="Contact">
+    <div class="flex flex-col items-start gap-8">
+      <div class={body}>
+        <p>I’m currently open to new UI design opportunities and excited to take on new challenges.</p>
+        <p class="mt-[1lh]">If you think my experience could be a good fit for your team, don’t hesitate to contact me via email or message me on LinkedIn.</p>
+      </div>
+      <ContactLinks />
+    </div>
+  </HomeSection>
+</Base>

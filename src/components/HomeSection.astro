@@ -1,0 +1,35 @@
+---
+// A numbered home page section ("01  Intro"). The heading takes the left half of an 8-column grid from
+// tablet up; the slot fills the right half. On phones everything stacks.
+interface Props {
+  id: string
+  number: string
+  title: string
+  wide?: boolean // heading spans 3 columns and the content 5 (the intro)
+  first?: boolean // no top divider
+  centered?: boolean // vertically centre the right column against the heading
+}
+const { id, number, title, wide = false, first = false, centered = false } = Astro.props
+---
+
+<section
+  id={id}
+  tabindex="-1"
+  class:list={['relative w-full scroll-mt-0 tablet:scroll-mt-[92px] desktop:scroll-mt-0 desktop:rule-l', !first && 'rule-t']}
+  {...first ? { 'data-appear': '0' } : {}}
+>
+  <div class="flex flex-col items-center gap-8 px-5 pt-8 pb-20 tablet:px-8 tablet:pb-[120px]">
+    <div class="grid w-full max-w-[1280px] grid-cols-1 gap-8 tablet:grid-cols-8">
+      <h2
+        class:list={[
+          'self-start leading-0 whitespace-pre-wrap text-[30px] tracking-[-0.3px] tablet:text-[45px] tablet:tracking-[-0.45px] desktop:text-[60px] desktop:tracking-[-0.6px]',
+          wide ? 'tablet:col-span-3' : 'tablet:col-span-4',
+        ]}
+      ><span class="lh-110 text-accent">{number}</span><span class="lh-110">{`  ${title}`}</span></h2>
+      <div class:list={[centered ? 'flex flex-col justify-center' : 'self-start', wide ? 'tablet:col-span-5' : 'tablet:col-span-4']}>
+        <slot />
+      </div>
+    </div>
+    <slot name="after" />
+  </div>
+</section>
