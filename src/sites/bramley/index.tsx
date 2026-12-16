@@ -1,17 +1,17 @@
 import MobileNavigation, { ContentsLink } from "../MobileNavigation";
 import { useActiveBreakpoint } from "./breakpoint";
-const imgHero = "/assets/b46cf0850a4237d7f5d3750fa12c8835f6743034.png";
-const imgImage11 = "/assets/327cd70cadba58d58607a96d0f1a32646980e154.png";
-const imgImage10 = "/assets/97d34ca788c1d9f864ef1e2a46e0c0f10278e397.png";
-const imgImage19 = "/assets/fa280466f872a6a138f3680ddf02bac1bf4ce9b7.png";
-const imgImage20 = "/assets/ab939732545a80a127bd9f2c8b9f3c5a3b31fbaf.png";
-const imgImage12 = "/assets/e3659f514507cb453e3cc98e1fc3769b052d626d.png";
-const imgImage21 = "/assets/a83c7bad93845275f22631937b0f720fb2216335.png";
-const imgImage13 = "/assets/72a3d0d53e97172e7fd442ec5f33de5c8e74fade.png";
-const imgImage14 = "/assets/7792a6601c632031c88e12ed5a6d9cb6acd5bbb7.png";
-const imgImage18 = "/assets/31666c5560953e2b1f8ccf664c10e473e74cd7d1.png";
-const imgImage15 = "/assets/a3f2c4b54fec90bf7148ef737720f46037ee91ed.png";
-const imgImage17 = "/assets/7b42346b0f2bda87bfcd89e582da35db06ca1460.png";
+const imgHero = "/assets/b46cf0850a4237d7f5d3750fa12c8835f6743034.avif";
+const imgImage11 = "/assets/327cd70cadba58d58607a96d0f1a32646980e154.avif";
+const imgImage10 = "/assets/97d34ca788c1d9f864ef1e2a46e0c0f10278e397.avif";
+const imgImage19 = "/assets/fa280466f872a6a138f3680ddf02bac1bf4ce9b7.avif";
+const imgImage20 = "/assets/ab939732545a80a127bd9f2c8b9f3c5a3b31fbaf.avif";
+const imgImage12 = "/assets/e3659f514507cb453e3cc98e1fc3769b052d626d.avif";
+const imgImage21 = "/assets/a83c7bad93845275f22631937b0f720fb2216335.avif";
+const imgImage13 = "/assets/72a3d0d53e97172e7fd442ec5f33de5c8e74fade.avif";
+const imgImage14 = "/assets/7792a6601c632031c88e12ed5a6d9cb6acd5bbb7.avif";
+const imgImage18 = "/assets/31666c5560953e2b1f8ccf664c10e473e74cd7d1.avif";
+const imgImage15 = "/assets/a3f2c4b54fec90bf7148ef737720f46037ee91ed.avif";
+const imgImage17 = "/assets/7b42346b0f2bda87bfcd89e582da35db06ca1460.avif";
 
 
 function MobileNavMobile() {
@@ -21,7 +21,7 @@ function MobileNavMobile() {
 function HeroMobile() {
   return (
     <div className="h-[292px] pointer-events-none relative shrink-0 w-full" data-name="Hero" data-node-id="2017:3999">
-      <img alt="Bramley Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHero} />
+      <img alt="Bramley Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHero} fetchPriority="high" decoding="async" />
       <div aria-hidden className="absolute border-[#0000001a] border-b border-solid inset-0" />
     </div>
   );
@@ -257,10 +257,10 @@ function Frame1Mobile() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[16px] gap-y-[16px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(2,minmax(0,1fr))] p-[16px] relative size-full">
           <div className="aspect-[1251/4096] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="image 11" data-node-id="2021:7162">
-            <img alt="Bramley homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage11} />
+            <img alt="Bramley homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage11} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[569/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="image 10" data-node-id="2021:5603">
-            <img alt="Bramley homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage10} />
+            <img alt="Bramley homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage10} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -274,10 +274,10 @@ function Frame7Mobile() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[16px] gap-y-[16px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[16px] relative size-full">
           <div className="aspect-[1798/4096] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="image 19" data-node-id="2025:3296">
-            <img alt="Bramley product page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage19} />
+            <img alt="Bramley product page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage19} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[358/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="image 20" data-node-id="2025:3304">
-            <img alt="Bramley product page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage20} />
+            <img alt="Bramley product page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage20} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -291,7 +291,7 @@ function Frame8Mobile() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[16px] relative size-full">
           <div className="aspect-[1326/4096] relative shrink-0 w-full" data-name="image 12" data-node-id="2021:7311">
-            <img alt="Bramley collection page with product grid, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage12} />
+            <img alt="Bramley collection page with product grid, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage12} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -305,7 +305,7 @@ function Frame5Mobile() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[16px] relative size-full">
           <div className="aspect-[780/3672] relative shrink-0 w-full" data-name="image 21" data-node-id="2025:3686">
-            <img alt="Bramley store locator page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage21} />
+            <img alt="Bramley store locator page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage21} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -331,10 +331,10 @@ function Frame1Mobile1() {
   return (
     <div className="bg-[#e0e0e0] col-1 gap-x-[16px] gap-y-[16px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] h-[480px] justify-self-start overflow-clip p-[16px] relative row-2 self-start shrink-0 w-[335px]" data-node-id="2017:4045">
       <div className="aspect-[2746/4096] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="image 13" data-node-id="2024:759">
-        <img alt="Bramley for Business trade homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage13} />
+        <img alt="Bramley for Business trade homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage13} loading="lazy" decoding="async" />
       </div>
       <div className="aspect-[510/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="image 14" data-node-id="2024:762">
-        <img alt="Bramley for Business trade homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage14} />
+        <img alt="Bramley for Business trade homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage14} loading="lazy" decoding="async" />
       </div>
     </div>
   );
@@ -344,7 +344,7 @@ function Frame8Mobile1() {
   return (
     <div className="col-1 content-stretch flex flex-col items-start justify-self-end overflow-clip p-[16px] relative row-3 self-start shrink-0 w-[335px]" style={{ backgroundImage: "linear-gradient(90deg, rgb(224, 224, 224) 0%, rgb(224, 224, 224) 100%), linear-gradient(90deg, rgb(255, 252, 247) 0%, rgb(255, 252, 247) 100%)" }} data-node-id="2017:4047">
       <div className="h-[250px] relative shrink-0 w-[304px]" data-name="image 18" data-node-id="2024:1929">
-        <img alt="Bramley for Business account dashboard, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage18} />
+        <img alt="Bramley for Business account dashboard, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage18} loading="lazy" decoding="async" />
       </div>
     </div>
   );
@@ -366,10 +366,10 @@ function Frame1Mobile2() {
   return (
     <div className="bg-[#e0e0e0] col-1 gap-x-[16px] gap-y-[16px] grid grid-cols-[repeat(8,minmax(0,1fr))] grid-rows-[repeat(1,fit-content(100%))] justify-self-start overflow-clip p-[16px] relative row-2 self-start shrink-0 w-[654px]" data-node-id="2024:799">
       <div className="aspect-[2402/4096] col-[1/span_4] justify-self-stretch relative row-1 shrink-0" data-name="image 15" data-node-id="2024:1924">
-        <img alt="Bramley for Business trade ordering page with product grid, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage15} />
+        <img alt="Bramley for Business trade ordering page with product grid, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage15} loading="lazy" decoding="async" />
       </div>
       <div className="aspect-[2880/2240] col-[5/span_4] justify-self-stretch relative row-1 shrink-0" data-name="image 17" data-node-id="2024:1910">
-        <img alt="Bramley for Business order list, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage17} />
+        <img alt="Bramley for Business order list, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage17} loading="lazy" decoding="async" />
       </div>
     </div>
   );
@@ -810,7 +810,7 @@ function NavigationTablet() {
 function HeroTablet() {
   return (
     <div className="h-[540px] pointer-events-none relative shrink-0 w-full" data-name="Hero" data-node-id="2017:3916">
-      <img alt="Bramley Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHero} />
+      <img alt="Bramley Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHero} fetchPriority="high" decoding="async" />
       <div aria-hidden className="absolute border-[#0000001a] border-b border-solid inset-0" />
     </div>
   );
@@ -1046,10 +1046,10 @@ function Frame1Tablet() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[1251/4096] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="image 11" data-node-id="2021:7161">
-            <img alt="Bramley homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage11} />
+            <img alt="Bramley homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage11} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[569/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="image 10" data-node-id="2021:5602">
-            <img alt="Bramley homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage10} />
+            <img alt="Bramley homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage10} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1063,7 +1063,7 @@ function Frame8Tablet() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[1326/4096] relative shrink-0 w-full" data-name="image 12" data-node-id="2021:7310">
-            <img alt="Bramley collection page with product grid, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage12} />
+            <img alt="Bramley collection page with product grid, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage12} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1077,7 +1077,7 @@ function Frame5Tablet() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[780/3672] relative shrink-0 w-full" data-name="image 21" data-node-id="2025:3685">
-            <img alt="Bramley store locator page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage21} />
+            <img alt="Bramley store locator page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage21} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1091,10 +1091,10 @@ function Frame7Tablet() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[358/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="image 20" data-node-id="2025:3303">
-            <img alt="Bramley product page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage20} />
+            <img alt="Bramley product page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage20} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[1798/4096] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="image 19" data-node-id="2025:3295">
-            <img alt="Bramley product page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage19} />
+            <img alt="Bramley product page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage19} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1122,10 +1122,10 @@ function Frame1Tablet1() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(2,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[2746/4096] col-[1/span_3] justify-self-stretch relative row-1 self-start shrink-0" data-name="image 13" data-node-id="2024:758">
-            <img alt="Bramley for Business trade homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage13} />
+            <img alt="Bramley for Business trade homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage13} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[510/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="image 14" data-node-id="2024:761">
-            <img alt="Bramley for Business trade homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage14} />
+            <img alt="Bramley for Business trade homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage14} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1139,7 +1139,7 @@ function Frame8Tablet1() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[3840/3160] relative shrink-0 w-full" data-name="image 18" data-node-id="2024:1928">
-            <img alt="Bramley for Business account dashboard, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage18} />
+            <img alt="Bramley for Business account dashboard, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage18} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1165,10 +1165,10 @@ function Frame1Tablet2() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(8,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="col-[1/span_2] h-[544px] justify-self-start relative row-1 shrink-0 w-[319px]" data-name="image 15" data-node-id="2024:1923">
-            <img alt="Bramley for Business trade ordering page with product grid, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage15} />
+            <img alt="Bramley for Business trade ordering page with product grid, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage15} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[2880/2240] col-[5/span_4] justify-self-stretch relative row-1 shrink-0" data-name="image 17" data-node-id="2024:1909">
-            <img alt="Bramley for Business order list, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage17} />
+            <img alt="Bramley for Business order list, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage17} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1615,7 +1615,7 @@ function NavigationDesktop() {
 function HeroDesktop() {
   return (
     <div className="h-[540px] pointer-events-none relative shrink-0 w-full" data-name="Hero" data-node-id="2017:3834">
-      <img alt="Bramley Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHero} />
+      <img alt="Bramley Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHero} fetchPriority="high" decoding="async" />
       <div aria-hidden className="absolute border-[#0000001a] border-b border-l border-solid inset-0" />
     </div>
   );
@@ -1852,10 +1852,10 @@ function Frame1Desktop() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[1251/4096] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="image 11" data-node-id="2021:7158">
-            <img alt="Bramley homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage11} />
+            <img alt="Bramley homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage11} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[569/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="image 10" data-node-id="2021:5599">
-            <img alt="Bramley homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage10} />
+            <img alt="Bramley homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage10} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1869,7 +1869,7 @@ function Frame5Desktop() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[780/3672] relative shrink-0 w-full" data-name="image 21" data-node-id="2025:3681">
-            <img alt="Bramley store locator page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage21} />
+            <img alt="Bramley store locator page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage21} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1883,10 +1883,10 @@ function Frame7Desktop() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[1798/4096] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="image 19" data-node-id="2025:3291">
-            <img alt="Bramley product page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage19} />
+            <img alt="Bramley product page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage19} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[358/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="image 20" data-node-id="2025:3299">
-            <img alt="Bramley product page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage20} />
+            <img alt="Bramley product page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage20} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1900,7 +1900,7 @@ function Frame8Desktop() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[1326/4096] relative shrink-0 w-full" data-name="image 12" data-node-id="2021:7307">
-            <img alt="Bramley collection page with product grid, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage12} />
+            <img alt="Bramley collection page with product grid, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage12} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1928,10 +1928,10 @@ function Frame1Desktop1() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[2746/4096] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="image 13" data-node-id="2024:754">
-            <img alt="Bramley for Business trade homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage13} />
+            <img alt="Bramley for Business trade homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage13} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[510/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="image 14" data-node-id="2024:760">
-            <img alt="Bramley for Business trade homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage14} />
+            <img alt="Bramley for Business trade homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage14} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1945,7 +1945,7 @@ function Frame8Desktop1() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[3840/3160] relative shrink-0 w-full" data-name="image 18" data-node-id="2024:1925">
-            <img alt="Bramley for Business account dashboard, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage18} />
+            <img alt="Bramley for Business account dashboard, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage18} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1971,10 +1971,10 @@ function Frame1Desktop2() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(8,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[2402/4096] col-[1/span_4] justify-self-stretch relative row-1 shrink-0" data-name="image 15" data-node-id="2024:1919">
-            <img alt="Bramley for Business trade ordering page with product grid, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage15} />
+            <img alt="Bramley for Business trade ordering page with product grid, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage15} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[2880/2240] col-[5/span_4] justify-self-stretch relative row-1 shrink-0" data-name="image 17" data-node-id="2024:1908">
-            <img alt="Bramley for Business order list, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage17} />
+            <img alt="Bramley for Business order list, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage17} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
