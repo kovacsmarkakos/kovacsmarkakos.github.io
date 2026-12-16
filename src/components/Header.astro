@@ -39,7 +39,7 @@ const { home = false } = Astro.props
       {
         sections.map(({ label, id }, index) => (
           <li>
-            <LabelLink href={home ? `#${id}` : '/'} label={label} mark={`0${index + 1}`} class="text-[13px] tracking-[-0.26px] desktop:text-[15px] desktop:tracking-[-0.3px]" />
+            <LabelLink href={home ? `#${id}` : `/#${id}`} label={label} mark={`0${index + 1}`} class="text-[13px] tracking-[-0.26px] desktop:text-[15px] desktop:tracking-[-0.3px]" />
           </li>
         ))
       }
