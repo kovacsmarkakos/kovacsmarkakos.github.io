@@ -1,11 +1,11 @@
 import MobileNavigation from "../MobileNavigation";
 import { useActiveBreakpoint } from "./breakpoint";
-const imgFrame277 = "/assets/3e6c69901b9d9dd38460decf6cead327fc0855b8.png";
-const imgImage1 = "/assets/29979abe0185189e57743cece393f2106caea349.png";
-const imgFrame278 = "/assets/11bccda1325b415000b108c94374eec917aa01e0.png";
-const imgImage2 = "/assets/e17c363f621751e16c1ecca8fae0da161965b5d8.png";
-const imgFrame279 = "/assets/b9f3bba9d6e02e58452a6f4d7bfb60a28f41f31e.png";
-const imgImage3 = "/assets/ddfac357868fd2b5dedb4b728f73c5a54daa4313.png";
+const imgFrame277 = "/assets/3e6c69901b9d9dd38460decf6cead327fc0855b8.avif";
+const imgImage1 = "/assets/29979abe0185189e57743cece393f2106caea349.avif";
+const imgFrame278 = "/assets/11bccda1325b415000b108c94374eec917aa01e0.avif";
+const imgImage2 = "/assets/e17c363f621751e16c1ecca8fae0da161965b5d8.avif";
+const imgFrame279 = "/assets/b9f3bba9d6e02e58452a6f4d7bfb60a28f41f31e.avif";
+const imgImage3 = "/assets/ddfac357868fd2b5dedb4b728f73c5a54daa4313.avif";
 
 function ContentMobile() {
   return (
@@ -127,7 +127,7 @@ function Image1Mobile() {
   return (
     <div className="aspect-[467/295.36260986328125] pointer-events-none relative rounded-tl-[2px] rounded-tr-[2px] shrink-0 w-full" data-name="Image 1" data-node-id="70:834">
       <div className="absolute inset-0 overflow-hidden rounded-tl-[2px] rounded-tr-[2px]">
-        <img alt="Ormonde Jayne Figma Mockup" className="absolute h-[153.94%] left-0 max-w-none top-[-3.51%] w-full" src={imgImage1} />
+        <img alt="Ormonde Jayne Figma Mockup" className="absolute h-[153.94%] left-0 max-w-none top-[-3.51%] w-full" src={imgImage1} loading="lazy" decoding="async" />
       </div>
       <div aria-hidden className="absolute border border-[#2d2d2d33] border-solid inset-[-1px] rounded-tl-[3px] rounded-tr-[3px] shadow-[0px_2px_25px_0px_#10101033]" />
     </div>
@@ -138,7 +138,7 @@ function Frame277Mobile() {
   return (
     <a className="aspect-[335/203.39886474609375] col-[1/span_4] cursor-pointer justify-self-stretch relative row-1 shrink-0" href="/ormondejayne" target="_self" aria-label="View the Ormonde Jayne case study" data-node-id="91:1074">
       <div aria-hidden className="absolute inset-0 pointer-events-none">
-        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame277} />
+        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame277} loading="lazy" decoding="async" />
         <div className="absolute bg-[#0000001a] inset-0" />
       </div>
       <div className="overflow-clip rounded-[inherit] size-full">
@@ -264,7 +264,7 @@ function Image1Mobile1() {
   return (
     <div className="aspect-[467/295.36260986328125] pointer-events-none relative rounded-tl-[2px] rounded-tr-[2px] shrink-0 w-full" data-name="Image 1" data-node-id="92:1591">
       <div className="absolute inset-0 overflow-hidden rounded-tl-[2px] rounded-tr-[2px]">
-        <img alt="BMW Figma Mockup" className="absolute h-[193.2%] left-0 max-w-none top-[0.01%] w-full" src={imgImage2} />
+        <img alt="BMW Figma Mockup" className="absolute h-[193.2%] left-0 max-w-none top-[0.01%] w-full" src={imgImage2} loading="lazy" decoding="async" />
       </div>
       <div aria-hidden className="absolute border border-[#2d2d2d33] border-solid inset-[-1px] rounded-tl-[3px] rounded-tr-[3px] shadow-[0px_2px_25px_0px_#10101033]" />
     </div>
@@ -275,7 +275,7 @@ function Frame278Mobile() {
   return (
     <a className="aspect-[467/286.8846435546875] col-[1/span_4] cursor-pointer justify-self-stretch relative row-1 shrink-0" href="/bmwexcellenceclub" target="_self" aria-label="View the BMW Excellence Club case study" data-node-id="92:1590">
       <div aria-hidden className="absolute inset-0 pointer-events-none">
-        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame278} />
+        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame278} loading="lazy" decoding="async" />
         <div className="absolute bg-[#0000001a] inset-0" />
       </div>
       <div className="overflow-clip rounded-[inherit] size-full">
@@ -401,7 +401,7 @@ function Image1Mobile2() {
   return (
     <div className="aspect-[467/295.36260986328125] pointer-events-none relative rounded-tl-[2px] rounded-tr-[2px] shrink-0 w-full" data-name="Image 1" data-node-id="2027:675">
       <div className="absolute inset-0 overflow-hidden rounded-tl-[2px] rounded-tr-[2px]">
-        <img alt="Bramley Figma Mockup" className="absolute h-[267.61%] left-0 max-w-none top-0 w-full" src={imgImage3} />
+        <img alt="Bramley Figma Mockup" className="absolute h-[267.61%] left-0 max-w-none top-0 w-full" src={imgImage3} loading="lazy" decoding="async" />
       </div>
       <div aria-hidden className="absolute border border-[#2d2d2d33] border-solid inset-[-1px] rounded-tl-[3px] rounded-tr-[3px] shadow-[0px_2px_25px_0px_#10101033]" />
     </div>
@@ -412,7 +412,7 @@ function Frame278Mobile1() {
   return (
     <a className="aspect-[467/286.8846435546875] col-[1/span_4] cursor-pointer justify-self-stretch relative row-1 shrink-0" href="/bramley" target="_self" aria-label="View the Bramley case study" data-node-id="2027:674">
       <div aria-hidden className="absolute inset-0 pointer-events-none">
-        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame279} />
+        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame279} loading="lazy" decoding="async" />
         <div className="absolute bg-[#0000001a] inset-0" />
       </div>
       <div className="overflow-clip rounded-[inherit] size-full">
@@ -1145,7 +1145,7 @@ function Image1Tablet() {
   return (
     <div className="aspect-[467/295.36260986328125] pointer-events-none relative rounded-tl-[2px] rounded-tr-[2px] shrink-0 w-full" data-name="Image 1" data-node-id="70:833">
       <div className="absolute inset-0 overflow-hidden rounded-tl-[2px] rounded-tr-[2px]">
-        <img alt="Ormonde Jayne Figma Mockup" className="absolute h-[153.94%] left-0 max-w-none top-[-3.51%] w-full" src={imgImage1} />
+        <img alt="Ormonde Jayne Figma Mockup" className="absolute h-[153.94%] left-0 max-w-none top-[-3.51%] w-full" src={imgImage1} loading="lazy" decoding="async" />
       </div>
       <div aria-hidden className="absolute border border-[#2d2d2d33] border-solid inset-[-1px] rounded-tl-[3px] rounded-tr-[3px] shadow-[0px_2px_25px_0px_#10101033]" />
     </div>
@@ -1156,7 +1156,7 @@ function Frame277Tablet() {
   return (
     <a className="aspect-[352/214.15081787109375] col-[1/span_4] cursor-pointer justify-self-stretch relative row-1 shrink-0" href="/ormondejayne" target="_self" aria-label="View the Ormonde Jayne case study" data-node-id="91:1075">
       <div aria-hidden className="absolute inset-0 pointer-events-none">
-        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame277} />
+        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame277} loading="lazy" decoding="async" />
         <div className="absolute bg-[#0000001a] inset-0" />
       </div>
       <div className="overflow-clip rounded-[inherit] size-full">
@@ -1181,7 +1181,7 @@ function Image1Tablet1() {
   return (
     <div className="aspect-[467/295.36260986328125] pointer-events-none relative rounded-tl-[2px] rounded-tr-[2px] shrink-0 w-full" data-name="Image 1" data-node-id="92:1589">
       <div className="absolute inset-0 overflow-hidden rounded-tl-[2px] rounded-tr-[2px]">
-        <img alt="BMW Figma Mockup" className="absolute h-[193.2%] left-0 max-w-none top-[0.01%] w-full" src={imgImage2} />
+        <img alt="BMW Figma Mockup" className="absolute h-[193.2%] left-0 max-w-none top-[0.01%] w-full" src={imgImage2} loading="lazy" decoding="async" />
       </div>
       <div aria-hidden className="absolute border border-[#2d2d2d33] border-solid inset-[-1px] rounded-tl-[3px] rounded-tr-[3px] shadow-[0px_2px_25px_0px_#10101033]" />
     </div>
@@ -1192,7 +1192,7 @@ function Frame278Tablet() {
   return (
     <a className="aspect-[467/286.8846435546875] col-[1/span_4] cursor-pointer justify-self-stretch relative row-1 shrink-0" href="/bmwexcellenceclub" target="_self" aria-label="View the BMW Excellence Club case study" data-node-id="92:1588">
       <div aria-hidden className="absolute inset-0 pointer-events-none">
-        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame278} />
+        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame278} loading="lazy" decoding="async" />
         <div className="absolute bg-[#0000001a] inset-0" />
       </div>
       <div className="overflow-clip rounded-[inherit] size-full">
@@ -1320,7 +1320,7 @@ function Image1Tablet2() {
   return (
     <div className="aspect-[467/295.36260986328125] pointer-events-none relative rounded-tl-[2px] rounded-tr-[2px] shrink-0 w-full" data-name="Image 1" data-node-id="2027:656">
       <div className="absolute inset-0 overflow-hidden rounded-tl-[2px] rounded-tr-[2px]">
-        <img alt="Bramley Figma Mockup" className="absolute h-[267.61%] left-0 max-w-none top-0 w-full" src={imgImage3} />
+        <img alt="Bramley Figma Mockup" className="absolute h-[267.61%] left-0 max-w-none top-0 w-full" src={imgImage3} loading="lazy" decoding="async" />
       </div>
       <div aria-hidden className="absolute border border-[#2d2d2d33] border-solid inset-[-1px] rounded-tl-[3px] rounded-tr-[3px] shadow-[0px_2px_25px_0px_#10101033]" />
     </div>
@@ -1331,7 +1331,7 @@ function Frame278Tablet1() {
   return (
     <a className="aspect-[467/286.8846435546875] col-[1/span_4] cursor-pointer justify-self-stretch relative row-1 shrink-0" href="/bramley" target="_self" aria-label="View the Bramley case study" data-node-id="2027:655">
       <div aria-hidden className="absolute inset-0 pointer-events-none">
-        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame279} />
+        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame279} loading="lazy" decoding="async" />
         <div className="absolute bg-[#0000001a] inset-0" />
       </div>
       <div className="overflow-clip rounded-[inherit] size-full">
@@ -1966,7 +1966,7 @@ function Image1Desktop() {
   return (
     <div className="aspect-[467/295.36260986328125] pointer-events-none relative rounded-tl-[2px] rounded-tr-[2px] shrink-0 w-full" data-name="Image 1" data-node-id="70:829">
       <div className="absolute inset-0 overflow-hidden rounded-tl-[2px] rounded-tr-[2px]">
-        <img alt="Ormonde Jayne Figma Mockup" className="absolute h-[153.94%] left-0 max-w-none top-[-3.51%] w-full" src={imgImage1} />
+        <img alt="Ormonde Jayne Figma Mockup" className="absolute h-[153.94%] left-0 max-w-none top-[-3.51%] w-full" src={imgImage1} loading="lazy" decoding="async" />
       </div>
       <div aria-hidden className="absolute border border-[#2d2d2d33] border-solid inset-[-1px] rounded-tl-[3px] rounded-tr-[3px] shadow-[0px_2px_25px_0px_#10101033]" />
     </div>
@@ -1977,7 +1977,7 @@ function Frame277Desktop() {
   return (
     <a className="aspect-[467/286.8846435546875] col-[1/span_4] cursor-pointer justify-self-stretch relative row-1 shrink-0" href="/ormondejayne" target="_self" aria-label="View the Ormonde Jayne case study" data-node-id="91:1076">
       <div aria-hidden className="absolute inset-0 pointer-events-none">
-        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame277} />
+        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame277} loading="lazy" decoding="async" />
         <div className="absolute bg-[#0000001a] inset-0" />
       </div>
       <div className="overflow-clip rounded-[inherit] size-full">
@@ -2105,7 +2105,7 @@ function Image1Desktop1() {
   return (
     <div className="aspect-[467/295.36260986328125] pointer-events-none relative rounded-tl-[2px] rounded-tr-[2px] shrink-0 w-full" data-name="Image 1" data-node-id="92:1584">
       <div className="absolute inset-0 overflow-hidden rounded-tl-[2px] rounded-tr-[2px]">
-        <img alt="BMW Figma Mockup" className="absolute h-[193.2%] left-0 max-w-none top-[0.01%] w-full" src={imgImage2} />
+        <img alt="BMW Figma Mockup" className="absolute h-[193.2%] left-0 max-w-none top-[0.01%] w-full" src={imgImage2} loading="lazy" decoding="async" />
       </div>
       <div aria-hidden className="absolute border border-[#2d2d2d33] border-solid inset-[-1px] rounded-tl-[3px] rounded-tr-[3px] shadow-[0px_2px_25px_0px_#10101033]" />
     </div>
@@ -2116,7 +2116,7 @@ function Frame278Desktop() {
   return (
     <a className="aspect-[467/286.8846435546875] col-[1/span_4] cursor-pointer justify-self-stretch relative row-1 shrink-0" href="/bmwexcellenceclub" target="_self" aria-label="View the BMW Excellence Club case study" data-node-id="92:1583">
       <div aria-hidden className="absolute inset-0 pointer-events-none">
-        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame278} />
+        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame278} loading="lazy" decoding="async" />
         <div className="absolute bg-[#0000001a] inset-0" />
       </div>
       <div className="overflow-clip rounded-[inherit] size-full">
@@ -2244,7 +2244,7 @@ function Image1Desktop2() {
   return (
     <div className="aspect-[467/295.36260986328125] pointer-events-none relative rounded-tl-[2px] rounded-tr-[2px] shrink-0 w-full" data-name="Image 1" data-node-id="2027:637">
       <div className="absolute inset-0 overflow-hidden rounded-tl-[2px] rounded-tr-[2px]">
-        <img alt="Bramley Figma Mockup" className="absolute h-[267.61%] left-0 max-w-none top-0 w-full" src={imgImage3} />
+        <img alt="Bramley Figma Mockup" className="absolute h-[267.61%] left-0 max-w-none top-0 w-full" src={imgImage3} loading="lazy" decoding="async" />
       </div>
       <div aria-hidden className="absolute border border-[#2d2d2d33] border-solid inset-[-1px] rounded-tl-[3px] rounded-tr-[3px] shadow-[0px_2px_25px_0px_#10101033]" />
     </div>
@@ -2255,7 +2255,7 @@ function Frame278Desktop1() {
   return (
     <a className="aspect-[467/286.8846435546875] col-[1/span_4] cursor-pointer justify-self-stretch relative row-1 shrink-0" href="/bramley" target="_self" aria-label="View the Bramley case study" data-node-id="2027:636">
       <div aria-hidden className="absolute inset-0 pointer-events-none">
-        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame279} />
+        <img alt="" className="absolute max-w-none object-cover size-full" src={imgFrame279} loading="lazy" decoding="async" />
         <div className="absolute bg-[#0000001a] inset-0" />
       </div>
       <div className="overflow-clip rounded-[inherit] size-full">

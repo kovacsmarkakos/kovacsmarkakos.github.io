@@ -44,22 +44,32 @@ export default function App() {
   const { width } = useActiveBreakpoint()
   const breakpoint = width < 800 ? 'mobile' : width < 1280 ? 'tablet' : 'desktop'
 
+  // Jump to a deep-linked section once, on page load. This must not re-run when the breakpoint
+  // layout swaps, or resizing would pull the visitor back to the section in the URL.
   useEffect(() => {
     const hash = window.location.hash.slice(1)
+    if (!hash) return
     let active = true
-    if (hash) {
-      document.getElementById(hash)?.scrollIntoView()
-      // Text reflows once the bundled fonts load; repeat the jump unless the visitor has interacted since.
-      const interactions = ['wheel', 'touchstart', 'pointerdown', 'keydown'] as const
-      const stop = () => { active = false }
-      interactions.forEach((type) => window.addEventListener(type, stop, { once: true, passive: true }))
-      document.fonts?.ready.then(() => {
-        interactions.forEach((type) => window.removeEventListener(type, stop))
-        if (active) document.getElementById(hash)?.scrollIntoView()
-      })
+    document.getElementById(hash)?.scrollIntoView()
+    // Text reflows once the bundled fonts load; repeat the jump unless the visitor has interacted since.
+    const interactions = ['wheel', 'touchstart', 'pointerdown', 'keydown'] as const
+    const stop = () => { active = false }
+    const unlisten = () => interactions.forEach((type) => window.removeEventListener(type, stop))
+    interactions.forEach((type) => window.addEventListener(type, stop, { once: true, passive: true }))
+    document.fonts?.ready.then(() => {
+      unlisten()
+      if (active) document.getElementById(hash)?.scrollIntoView()
+    })
+    return () => {
+      active = false
+      unlisten()
     }
+  }, [])
+
+  // Each breakpoint renders its own DOM, so re-attach the scroll-in animations when it changes.
+  useEffect(() => {
     const motion = window.matchMedia('(prefers-reduced-motion: reduce)')
-    if (!('IntersectionObserver' in window)) return () => { active = false }
+    if (!('IntersectionObserver' in window)) return
     const observer = new IntersectionObserver((entries) => {
       for (const { target, isIntersecting } of entries) {
         if (!isIntersecting || motion.matches || !(target instanceof HTMLElement)) continue
@@ -73,10 +83,7 @@ export default function App() {
       }
     })
     root.current?.querySelectorAll('[data-appear]').forEach((node) => observer.observe(node))
-    return () => {
-      active = false
-      observer.disconnect()
-    }
+    return () => observer.disconnect()
   }, [breakpoint])
 
   return (

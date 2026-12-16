@@ -19,6 +19,18 @@ pnpm build
 pnpm preview
 ```
 
+## Images
+
+The original full-size PNGs live in `source-images/` and are not served. The site serves an AVIF copy of each (`public/assets/<name>.avif`, colour kept at full resolution so UI edges stay crisp), at most 1600 px wide (2560 px for the case-study heroes), the same file on every screen size. Images below the hero load lazily. To add or replace an image, put the PNG in `source-images/` and regenerate (needs [uv](https://docs.astral.sh/uv/)):
+
+```bash
+uv run --no-project --with pillow python scripts/optimize-images.py
+```
+
+Then reference it in the page as `/assets/<name>.avif` with `loading="lazy" decoding="async"`.
+
+## Deploy
+
 Deploy `dist/` at the origin root. Configure the static host to serve `index.html` for non-file paths, so a fresh visit to a case-study URL works. The source preserves the original `noindex, nofollow`; change that only if you intend the public site to be indexed.
 
 | Page | Route | Desktop / tablet / mobile reference nodes |
