@@ -1,15 +1,15 @@
 import MobileNavigation, { ContentsLink } from "../MobileNavigation";
 import { useActiveBreakpoint } from "./breakpoint";
-const imgHero = "/assets/06381d7dde29ef80261acbc92b27f428e296b3fc.png";
-const imgLandingDesktop = "/assets/4a865d190f5df8fb8b2b869340c696eee4581893.png";
-const imgLandingMobile = "/assets/b91f521e2cd631a7f7a28af8eacbfdcaac84a4eb.png";
-const imgPremiumOffersConciergeSpecific = "/assets/9d1e0689edfb105ff1c4e9df378eb3666f73fdaf.png";
-const imgOffersMobile = "/assets/13c6875b44d0fc8af224a3504dbd500c62d47381.png";
-const imgAccountMobile1 = "/assets/8f82a13e4cdc7ec184870f84e6bbd384b3dab32e.png";
-const imgBespokeEvents = "/assets/91a41849d259defc3da48ab386430de02ad1f358.png";
-const imgComponents = "/assets/3aa52ac99fa35636a4f09e7f8e00e39084a9c898.png";
-const imgHeaderFooterNavigation = "/assets/1a6b792e524a7af491a2156a9eee9290afc01725.png";
-const imgLoginRegisterPasswordReset = "/assets/28313390bcd76646ef725e2fdcb89a9a63b6fc83.png";
+const imgHero = "/assets/06381d7dde29ef80261acbc92b27f428e296b3fc.avif";
+const imgLandingDesktop = "/assets/4a865d190f5df8fb8b2b869340c696eee4581893.avif";
+const imgLandingMobile = "/assets/b91f521e2cd631a7f7a28af8eacbfdcaac84a4eb.avif";
+const imgPremiumOffersConciergeSpecific = "/assets/9d1e0689edfb105ff1c4e9df378eb3666f73fdaf.avif";
+const imgOffersMobile = "/assets/13c6875b44d0fc8af224a3504dbd500c62d47381.avif";
+const imgAccountMobile1 = "/assets/8f82a13e4cdc7ec184870f84e6bbd384b3dab32e.avif";
+const imgBespokeEvents = "/assets/91a41849d259defc3da48ab386430de02ad1f358.avif";
+const imgComponents = "/assets/3aa52ac99fa35636a4f09e7f8e00e39084a9c898.avif";
+const imgHeaderFooterNavigation = "/assets/1a6b792e524a7af491a2156a9eee9290afc01725.avif";
+const imgLoginRegisterPasswordReset = "/assets/28313390bcd76646ef725e2fdcb89a9a63b6fc83.avif";
 
 
 function MobileNavMobile() {
@@ -19,7 +19,7 @@ function MobileNavMobile() {
 function HeroMobile() {
   return (
     <div className="h-[292px] pointer-events-none relative shrink-0 w-full" data-name="Hero" data-node-id="73:486">
-      <img alt="BMW Excellence Club Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHero} />
+      <img alt="BMW Excellence Club Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHero} fetchPriority="high" decoding="async" />
       <div aria-hidden className="absolute border-[#0000001a] border-b border-solid inset-0" />
     </div>
   );
@@ -245,10 +245,10 @@ function Frame1Mobile() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[16px] gap-y-[16px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(2,minmax(0,1fr))] p-[16px] relative size-full">
           <div className="aspect-[1329/4096] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="Landing- Desktop" data-node-id="2021:5582">
-            <img alt="BMW Excellence Club landing page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingDesktop} />
+            <img alt="BMW Excellence Club landing page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingDesktop} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[249/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="Landing- Mobile" data-node-id="2021:5588">
-            <img alt="BMW Excellence Club landing page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingMobile} />
+            <img alt="BMW Excellence Club landing page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingMobile} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -262,10 +262,10 @@ function Frame7Mobile() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[16px] gap-y-[16px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[16px] relative size-full">
           <div className="aspect-[2047/4096] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="Premium Offers, Concierge Specific" data-node-id="84:1558">
-            <img alt="BMW Excellence Club premium offer detail page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPremiumOffersConciergeSpecific} />
+            <img alt="BMW Excellence Club premium offer detail page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPremiumOffersConciergeSpecific} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[321/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="Offers - Mobile" data-node-id="84:1563">
-            <img alt="BMW Excellence Club offer detail page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgOffersMobile} />
+            <img alt="BMW Excellence Club offer detail page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgOffersMobile} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -279,7 +279,7 @@ function Frame5Mobile() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[16px] relative size-full">
           <div className="aspect-[390/2300] relative shrink-0 w-full" data-name="accountMobile 1" data-node-id="84:1569">
-            <img alt="BMW Excellence Club member account page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAccountMobile1} />
+            <img alt="BMW Excellence Club member account page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAccountMobile1} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -293,7 +293,7 @@ function Frame8Mobile() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[16px] relative size-full">
           <div className="aspect-[1086/4096] relative shrink-0 w-full" data-name="Bespoke Events" data-node-id="84:1507">
-            <img alt="BMW Excellence Club events listing page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBespokeEvents} />
+            <img alt="BMW Excellence Club events listing page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBespokeEvents} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -321,7 +321,7 @@ function Frame1Mobile1() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[16px] gap-y-[16px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,fit-content(100%))] p-[16px] relative size-full">
           <div className="aspect-[4096/2776] col-[1/span_4] justify-self-stretch relative row-1 shrink-0" data-name="Components" data-node-id="84:1533">
-            <img alt="BMW Excellence Club form and button components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgComponents} />
+            <img alt="BMW Excellence Club form and button components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgComponents} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -335,7 +335,7 @@ function Frame8Mobile1() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[16px] relative size-full">
           <div className="aspect-[4096/3708] relative shrink-0 w-full" data-name="Header, Footer, Navigation" data-node-id="84:1538">
-            <img alt="BMW Excellence Club header, footer and navigation menu designs" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHeaderFooterNavigation} />
+            <img alt="BMW Excellence Club header, footer and navigation menu designs" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHeaderFooterNavigation} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -361,7 +361,7 @@ function Frame1Mobile2() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[16px] gap-y-[16px] grid grid-cols-[repeat(1,minmax(0,1fr))] grid-rows-[repeat(1,fit-content(100%))] p-[16px] relative size-full">
           <div className="aspect-[2896/3187] col-1 justify-self-stretch relative row-1 shrink-0" data-name="Login,register,Password Reset" data-node-id="84:1548">
-            <img alt="BMW Excellence Club login, registration and password reset screens" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLoginRegisterPasswordReset} />
+            <img alt="BMW Excellence Club login, registration and password reset screens" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLoginRegisterPasswordReset} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -813,7 +813,7 @@ function NavigationTablet() {
 function HeroTablet() {
   return (
     <div className="h-[540px] pointer-events-none relative shrink-0 w-full" data-name="Hero" data-node-id="73:393">
-      <img alt="BMW Excellence Club Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHero} />
+      <img alt="BMW Excellence Club Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHero} fetchPriority="high" decoding="async" />
       <div aria-hidden className="absolute border-[#0000001a] border-b border-solid inset-0" />
     </div>
   );
@@ -1039,10 +1039,10 @@ function Frame1Tablet() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[1329/4096] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="Landing- Desktop" data-node-id="2021:5581">
-            <img alt="BMW Excellence Club landing page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingDesktop} />
+            <img alt="BMW Excellence Club landing page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingDesktop} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[249/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="Landing- Mobile" data-node-id="2021:5587">
-            <img alt="BMW Excellence Club landing page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingMobile} />
+            <img alt="BMW Excellence Club landing page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingMobile} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1056,7 +1056,7 @@ function Frame8Tablet() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="h-[464px] relative shrink-0 w-[123px]" data-name="Bespoke Events" data-node-id="84:1506">
-            <img alt="BMW Excellence Club events listing page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBespokeEvents} />
+            <img alt="BMW Excellence Club events listing page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBespokeEvents} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1070,7 +1070,7 @@ function Frame5Tablet() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[390/2300] relative shrink-0 w-full" data-name="accountMobile 1" data-node-id="84:1568">
-            <img alt="BMW Excellence Club member account page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAccountMobile1} />
+            <img alt="BMW Excellence Club member account page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAccountMobile1} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1084,10 +1084,10 @@ function Frame7Tablet() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[2047/4096] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="Premium Offers, Concierge Specific" data-node-id="84:1557">
-            <img alt="BMW Excellence Club premium offer detail page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPremiumOffersConciergeSpecific} />
+            <img alt="BMW Excellence Club premium offer detail page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPremiumOffersConciergeSpecific} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[321/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="Offers - Mobile" data-node-id="84:1562">
-            <img alt="BMW Excellence Club offer detail page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgOffersMobile} />
+            <img alt="BMW Excellence Club offer detail page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgOffersMobile} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1115,7 +1115,7 @@ function Frame1Tablet1() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(1,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[4096/2776] col-1 justify-self-stretch relative row-1 shrink-0" data-name="Components" data-node-id="84:1532">
-            <img alt="BMW Excellence Club form and button components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgComponents} />
+            <img alt="BMW Excellence Club form and button components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgComponents} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1129,7 +1129,7 @@ function Frame8Tablet1() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[4096/3708] relative shrink-0 w-full" data-name="Header, Footer, Navigation" data-node-id="84:1537">
-            <img alt="BMW Excellence Club header, footer and navigation menu designs" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHeaderFooterNavigation} />
+            <img alt="BMW Excellence Club header, footer and navigation menu designs" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHeaderFooterNavigation} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1155,7 +1155,7 @@ function Frame1Tablet2() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(1,minmax(0,1fr))] grid-rows-[repeat(1,fit-content(100%))] p-[32px] relative size-full">
           <div className="aspect-[2896/3187] col-1 justify-self-stretch relative row-1 shrink-0" data-name="Login,register,Password Reset" data-node-id="84:1547">
-            <img alt="BMW Excellence Club login, registration and password reset screens" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLoginRegisterPasswordReset} />
+            <img alt="BMW Excellence Club login, registration and password reset screens" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLoginRegisterPasswordReset} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1611,7 +1611,7 @@ function NavigationDesktop() {
 function HeroDesktop() {
   return (
     <div className="h-[540px] pointer-events-none relative shrink-0 w-full" data-name="Hero" data-node-id="73:301">
-      <img alt="BMW Excellence Club Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHero} />
+      <img alt="BMW Excellence Club Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHero} fetchPriority="high" decoding="async" />
       <div aria-hidden className="absolute border-[#0000001a] border-b border-l border-solid inset-0" />
     </div>
   );
@@ -1838,10 +1838,10 @@ function Frame1Desktop() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[1329/4096] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="Landing- Desktop" data-node-id="2021:5577">
-            <img alt="BMW Excellence Club landing page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingDesktop} />
+            <img alt="BMW Excellence Club landing page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingDesktop} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[249/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="Landing- Mobile" data-node-id="2021:5583">
-            <img alt="BMW Excellence Club landing page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingMobile} />
+            <img alt="BMW Excellence Club landing page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingMobile} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1855,7 +1855,7 @@ function Frame5Desktop() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[390/2300] relative shrink-0 w-full" data-name="accountMobile 1" data-node-id="84:1565">
-            <img alt="BMW Excellence Club member account page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAccountMobile1} />
+            <img alt="BMW Excellence Club member account page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAccountMobile1} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1869,10 +1869,10 @@ function Frame7Desktop() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[2047/4096] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="Premium Offers, Concierge Specific" data-node-id="84:1554">
-            <img alt="BMW Excellence Club premium offer detail page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPremiumOffersConciergeSpecific} />
+            <img alt="BMW Excellence Club premium offer detail page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPremiumOffersConciergeSpecific} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[321/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="Offers - Mobile" data-node-id="84:1559">
-            <img alt="BMW Excellence Club offer detail page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgOffersMobile} />
+            <img alt="BMW Excellence Club offer detail page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgOffersMobile} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1886,7 +1886,7 @@ function Frame8Desktop() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[1086/4096] relative shrink-0 w-full" data-name="Bespoke Events" data-node-id="84:1503">
-            <img alt="BMW Excellence Club events listing page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBespokeEvents} />
+            <img alt="BMW Excellence Club events listing page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBespokeEvents} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1914,7 +1914,7 @@ function Frame1Desktop1() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[4096/2776] col-[1/span_4] justify-self-stretch relative row-1 shrink-0" data-name="Components" data-node-id="84:1529">
-            <img alt="BMW Excellence Club form and button components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgComponents} />
+            <img alt="BMW Excellence Club form and button components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgComponents} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1928,7 +1928,7 @@ function Frame8Desktop1() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[4096/3708] relative shrink-0 w-full" data-name="Header, Footer, Navigation" data-node-id="84:1534">
-            <img alt="BMW Excellence Club header, footer and navigation menu designs" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHeaderFooterNavigation} />
+            <img alt="BMW Excellence Club header, footer and navigation menu designs" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHeaderFooterNavigation} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1954,7 +1954,7 @@ function Frame1Desktop2() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(1,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[2896/3187] col-1 justify-self-stretch relative row-1 shrink-0" data-name="Login,register,Password Reset" data-node-id="84:1539">
-            <img alt="BMW Excellence Club login, registration and password reset screens" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLoginRegisterPasswordReset} />
+            <img alt="BMW Excellence Club login, registration and password reset screens" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLoginRegisterPasswordReset} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>

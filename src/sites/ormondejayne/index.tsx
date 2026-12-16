@@ -1,20 +1,20 @@
 import MobileNavigation, { ContentsLink } from "../MobileNavigation";
 import { useActiveBreakpoint } from "./breakpoint";
-const imgHeroSection = "/assets/0594ccf972d6aa74f238c831c727c0472226327c.png";
-const imgLandingPageDesktop = "/assets/e31672399bbc95f607270f352146a82cdcec5a2b.png";
-const imgLandingPageMobile = "/assets/8822d8d75cf90ef509b7550317ed322d7543623f.png";
-const imgPdpDesktop = "/assets/0da913846d347a807daaec15292cf5b77426ed5c.png";
-const imgLandingPageMobile1 = "/assets/189381186f74cc32254c07d00a1097d6e45550df.png";
-const imgCollectionPageMobile = "/assets/60bb6f5ec6e99add7e1e3e8202e1e01cd591d38b.png";
-const imgCartDesktop = "/assets/a3bee6024a4a86a13892dad46f103cbe84b5eac9.png";
-const imgHeaderFooterNavigationComponents1 = "/assets/7b72d1f89c7f93e6726981cbc574d80ccc491279.png";
-const imgButtonAndCardComponents = "/assets/b5a614f8362ac1e915783e6ed542642e8eae1293.png";
-const imgLogo = "/assets/ed8e8c1001b6416c59d36359b989092e5e821fbc.png";
-const imgColourPalette = "/assets/8990cba45b4ac0fde2c781c9616db0ac8b1e880a.png";
-const imgTypography = "/assets/eb8a473f8fa56a68149964f2c3d192ecd52369d2.png";
-const imgEngravingGiftModalDesktop = "/assets/55e5c664cc8a4cf412ccbaa67b9a9a6f06388d1b.png";
-const imgEngravingGiftModalMobile = "/assets/7a7c702189e19bbd84590868e068ececa3501754.png";
-const imgBookModalDesktop1 = "/assets/9fbf7753ef7a8681826244fa5bf3547eb10b4212.png";
+const imgHeroSection = "/assets/0594ccf972d6aa74f238c831c727c0472226327c.avif";
+const imgLandingPageDesktop = "/assets/e31672399bbc95f607270f352146a82cdcec5a2b.avif";
+const imgLandingPageMobile = "/assets/8822d8d75cf90ef509b7550317ed322d7543623f.avif";
+const imgPdpDesktop = "/assets/0da913846d347a807daaec15292cf5b77426ed5c.avif";
+const imgLandingPageMobile1 = "/assets/189381186f74cc32254c07d00a1097d6e45550df.avif";
+const imgCollectionPageMobile = "/assets/60bb6f5ec6e99add7e1e3e8202e1e01cd591d38b.avif";
+const imgCartDesktop = "/assets/a3bee6024a4a86a13892dad46f103cbe84b5eac9.avif";
+const imgHeaderFooterNavigationComponents1 = "/assets/7b72d1f89c7f93e6726981cbc574d80ccc491279.avif";
+const imgButtonAndCardComponents = "/assets/b5a614f8362ac1e915783e6ed542642e8eae1293.avif";
+const imgLogo = "/assets/ed8e8c1001b6416c59d36359b989092e5e821fbc.avif";
+const imgColourPalette = "/assets/8990cba45b4ac0fde2c781c9616db0ac8b1e880a.avif";
+const imgTypography = "/assets/eb8a473f8fa56a68149964f2c3d192ecd52369d2.avif";
+const imgEngravingGiftModalDesktop = "/assets/55e5c664cc8a4cf412ccbaa67b9a9a6f06388d1b.avif";
+const imgEngravingGiftModalMobile = "/assets/7a7c702189e19bbd84590868e068ececa3501754.avif";
+const imgBookModalDesktop1 = "/assets/9fbf7753ef7a8681826244fa5bf3547eb10b4212.avif";
 
 
 function MobileNavMobile() {
@@ -24,7 +24,7 @@ function MobileNavMobile() {
 function HeroSectionMobile() {
   return (
     <section className="block h-[292px] pointer-events-none relative shrink-0 w-full" data-name="Hero section" data-node-id="12:765">
-      <img alt="Ormonde Jayne Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHeroSection} />
+      <img alt="Ormonde Jayne Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHeroSection} fetchPriority="high" decoding="async" />
       <div aria-hidden className="absolute border-[#0000001a] border-b border-solid inset-0" />
     </section>
   );
@@ -252,10 +252,10 @@ function Frame1Mobile() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[16px] gap-y-[16px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(2,minmax(0,1fr))] p-[16px] relative size-full">
           <div className="aspect-[223/902] col-[1/span_3] justify-self-stretch relative row-1 self-start shrink-0" data-name="Landing Page - Desktop" data-node-id="26:823">
-            <img alt="Ormonde Jayne homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageDesktop} />
+            <img alt="Ormonde Jayne homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageDesktop} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[63.75/913] col-4 justify-self-stretch relative row-1 self-start shrink-0" data-name="Landing Page - Mobile" data-node-id="26:814">
-            <img alt="Ormonde Jayne homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageMobile} />
+            <img alt="Ormonde Jayne homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageMobile} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -269,10 +269,10 @@ function Frame7Mobile() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[16px] gap-y-[16px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[16px] relative size-full">
           <div className="aspect-[540/1810] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="PDP - Desktop" data-node-id="39:280">
-            <img alt="Ormonde Jayne product page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPdpDesktop} />
+            <img alt="Ormonde Jayne product page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPdpDesktop} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[286/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="Landing Page - Mobile" data-node-id="26:843">
-            <img alt="Ormonde Jayne product page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageMobile1} />
+            <img alt="Ormonde Jayne product page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageMobile1} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -286,7 +286,7 @@ function Frame5Mobile() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[16px] relative size-full">
           <div className="aspect-[390/2981] relative shrink-0 w-full" data-name="Collection Page - Mobile" data-node-id="39:290">
-            <img alt="Ormonde Jayne collection page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCollectionPageMobile} />
+            <img alt="Ormonde Jayne collection page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCollectionPageMobile} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -300,7 +300,7 @@ function Frame8Mobile() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[16px] relative size-full">
           <div className="aspect-[1440/1723] relative shrink-0 w-full" data-name="Cart - Desktop" data-node-id="39:316">
-            <img alt="Ormonde Jayne cart page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCartDesktop} />
+            <img alt="Ormonde Jayne cart page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCartDesktop} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -328,7 +328,7 @@ function Frame1Mobile1() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[16px] gap-y-[16px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,fit-content(100%))] p-[16px] relative size-full">
           <div className="aspect-[4096/3337] col-[1/span_4] justify-self-stretch relative row-1 shrink-0" data-name="Header, Footer, Navigation Components 1" data-node-id="41:342">
-            <img alt="Ormonde Jayne header, footer and navigation components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHeaderFooterNavigationComponents1} />
+            <img alt="Ormonde Jayne header, footer and navigation components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHeaderFooterNavigationComponents1} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -342,7 +342,7 @@ function Frame8Mobile1() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[16px] relative size-full">
           <div className="aspect-[1874/2688] relative shrink-0 w-full" data-name="Button and Card Components" data-node-id="41:336">
-            <img alt="Ormonde Jayne button and product card components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgButtonAndCardComponents} />
+            <img alt="Ormonde Jayne button and product card components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgButtonAndCardComponents} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -368,13 +368,13 @@ function Frame1Mobile2() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[16px] gap-y-[16px] grid grid-cols-[repeat(1,minmax(0,1fr))] grid-rows-[repeat(3,fit-content(100%))] p-[16px] relative size-full">
           <div className="aspect-[2160/1758] col-1 justify-self-stretch relative row-2 shrink-0" data-name="Logo" data-node-id="44:362">
-            <img alt="Ormonde Jayne logo on light and dark backgrounds" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLogo} />
+            <img alt="Ormonde Jayne logo on light and dark backgrounds" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLogo} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[2160/1506] col-1 justify-self-stretch relative row-1 shrink-0" data-name="Colour Palette" data-node-id="44:353">
-            <img alt="Ormonde Jayne digital colour palette" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgColourPalette} />
+            <img alt="Ormonde Jayne digital colour palette" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgColourPalette} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[2160/3402] col-1 justify-self-stretch relative row-3 shrink-0" data-name="Typography" data-node-id="44:350">
-            <img alt="Ormonde Jayne digital typography styles" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgTypography} />
+            <img alt="Ormonde Jayne digital typography styles" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgTypography} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -399,10 +399,10 @@ function Frame1Mobile3() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[16px] gap-y-[16px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,fit-content(100%))] p-[16px] relative size-full">
           <div className="aspect-[1440/920] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="Engraving & Gift Modal - Desktop" data-node-id="44:373">
-            <img alt="Ormonde Jayne engraving and gift wrapping modal, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgEngravingGiftModalDesktop} />
+            <img alt="Ormonde Jayne engraving and gift wrapping modal, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgEngravingGiftModalDesktop} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[390/1500] col-4 justify-self-stretch relative row-1 shrink-0" data-name="Engraving & Gift Modal - Mobile" data-node-id="44:383">
-            <img alt="Ormonde Jayne engraving and gift wrapping modal, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgEngravingGiftModalMobile} />
+            <img alt="Ormonde Jayne engraving and gift wrapping modal, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgEngravingGiftModalMobile} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -416,7 +416,7 @@ function Frame8Mobile2() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[16px] relative size-full">
           <div className="aspect-[1440/920] relative shrink-0 w-full" data-name="Book Modal - Desktop-1" data-node-id="44:388">
-            <img alt="Ormonde Jayne appointment booking modal with calendar, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBookModalDesktop1} />
+            <img alt="Ormonde Jayne appointment booking modal with calendar, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBookModalDesktop1} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -845,7 +845,7 @@ function NavigationTablet() {
 function HeroSectionTablet() {
   return (
     <section className="block h-[540px] pointer-events-none relative shrink-0 w-full" data-name="Hero section" data-node-id="12:453">
-      <img alt="Ormonde Jayne Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHeroSection} />
+      <img alt="Ormonde Jayne Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHeroSection} fetchPriority="high" decoding="async" />
       <div aria-hidden className="absolute border-[#0000001a] border-b border-solid inset-0" />
     </section>
   );
@@ -1073,10 +1073,10 @@ function Frame1Tablet() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[1013/4096] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="Landing Page - Desktop" data-node-id="26:822">
-            <img alt="Ormonde Jayne homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageDesktop} />
+            <img alt="Ormonde Jayne homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageDesktop} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[286/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="Landing Page - Mobile" data-node-id="26:866">
-            <img alt="Ormonde Jayne homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageMobile} />
+            <img alt="Ormonde Jayne homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageMobile} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1090,7 +1090,7 @@ function Frame8Tablet() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[1440/1723] relative shrink-0 w-full" data-name="Cart - Desktop" data-node-id="39:315">
-            <img alt="Ormonde Jayne cart page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCartDesktop} />
+            <img alt="Ormonde Jayne cart page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCartDesktop} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1104,7 +1104,7 @@ function Frame5Tablet() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[390/2981] relative shrink-0 w-full" data-name="Collection Page - Mobile" data-node-id="39:289">
-            <img alt="Ormonde Jayne collection page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCollectionPageMobile} />
+            <img alt="Ormonde Jayne collection page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCollectionPageMobile} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1118,10 +1118,10 @@ function Frame7Tablet() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[540/1810] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="PDP - Desktop" data-node-id="39:279">
-            <img alt="Ormonde Jayne product page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPdpDesktop} />
+            <img alt="Ormonde Jayne product page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPdpDesktop} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[286/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="Landing Page - Mobile" data-node-id="26:840">
-            <img alt="Ormonde Jayne product page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageMobile1} />
+            <img alt="Ormonde Jayne product page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageMobile1} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1149,7 +1149,7 @@ function Frame1Tablet1() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[4096/3337] col-[1/span_4] justify-self-stretch relative row-1 shrink-0" data-name="Header, Footer, Navigation Components 1" data-node-id="41:341">
-            <img alt="Ormonde Jayne header, footer and navigation components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHeaderFooterNavigationComponents1} />
+            <img alt="Ormonde Jayne header, footer and navigation components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHeaderFooterNavigationComponents1} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1163,7 +1163,7 @@ function Frame8Tablet1() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[1874/2688] relative shrink-0 w-full" data-name="Button and Card Components" data-node-id="41:335">
-            <img alt="Ormonde Jayne button and product card components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgButtonAndCardComponents} />
+            <img alt="Ormonde Jayne button and product card components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgButtonAndCardComponents} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1189,13 +1189,13 @@ function Frame1Tablet2() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(2,minmax(0,1fr))] grid-rows-[repeat(2,fit-content(100%))] p-[32px] relative size-full">
           <div className="aspect-[2160/1506] col-1 justify-self-stretch relative row-1 shrink-0" data-name="Colour Palette" data-node-id="44:352">
-            <img alt="Ormonde Jayne digital colour palette" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgColourPalette} />
+            <img alt="Ormonde Jayne digital colour palette" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgColourPalette} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[2160/1758] col-1 justify-self-stretch relative row-2 shrink-0" data-name="Logo" data-node-id="44:361">
-            <img alt="Ormonde Jayne logo on light and dark backgrounds" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLogo} />
+            <img alt="Ormonde Jayne logo on light and dark backgrounds" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLogo} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[2160/3402] col-2 justify-self-stretch relative row-[1/span_2] shrink-0" data-name="Typography" data-node-id="44:349">
-            <img alt="Ormonde Jayne digital typography styles" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgTypography} />
+            <img alt="Ormonde Jayne digital typography styles" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgTypography} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1220,10 +1220,10 @@ function Frame1Tablet3() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[1440/920] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="Engraving & Gift Modal - Desktop" data-node-id="44:372">
-            <img alt="Ormonde Jayne engraving and gift wrapping modal, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgEngravingGiftModalDesktop} />
+            <img alt="Ormonde Jayne engraving and gift wrapping modal, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgEngravingGiftModalDesktop} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[390/1500] col-4 justify-self-stretch relative row-1 shrink-0" data-name="Engraving & Gift Modal - Mobile" data-node-id="44:382">
-            <img alt="Ormonde Jayne engraving and gift wrapping modal, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgEngravingGiftModalMobile} />
+            <img alt="Ormonde Jayne engraving and gift wrapping modal, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgEngravingGiftModalMobile} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1237,7 +1237,7 @@ function Frame8Tablet2() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[1440/920] relative shrink-0 w-full" data-name="Book Modal - Desktop-1" data-node-id="44:387">
-            <img alt="Ormonde Jayne appointment booking modal with calendar, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBookModalDesktop1} />
+            <img alt="Ormonde Jayne appointment booking modal with calendar, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBookModalDesktop1} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1670,7 +1670,7 @@ function NavigationDesktop() {
 function HeroSectionDesktop() {
   return (
     <section className="block h-[540px] pointer-events-none relative shrink-0 w-full" data-name="Hero section" data-node-id="12:142">
-      <img alt="Ormonde Jayne Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHeroSection} />
+      <img alt="Ormonde Jayne Website Hero" className="absolute inset-0 max-w-none object-cover size-full" src={imgHeroSection} fetchPriority="high" decoding="async" />
       <div aria-hidden className="absolute border-[#0000001a] border-b border-l border-solid inset-0" />
     </section>
   );
@@ -1899,10 +1899,10 @@ function Frame1Desktop() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[1013/4096] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="Landing Page - Desktop" data-node-id="26:821">
-            <img alt="Ormonde Jayne homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageDesktop} />
+            <img alt="Ormonde Jayne homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageDesktop} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[286/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="Landing Page - Mobile" data-node-id="26:812">
-            <img alt="Ormonde Jayne homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageMobile} />
+            <img alt="Ormonde Jayne homepage design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageMobile} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1916,7 +1916,7 @@ function Frame5Desktop() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[390/2981] relative shrink-0 w-full" data-name="Collection Page - Mobile" data-node-id="39:286">
-            <img alt="Ormonde Jayne collection page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCollectionPageMobile} />
+            <img alt="Ormonde Jayne collection page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCollectionPageMobile} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1930,10 +1930,10 @@ function Frame7Desktop() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[540/1810] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="PDP - Desktop" data-node-id="39:276">
-            <img alt="Ormonde Jayne product page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPdpDesktop} />
+            <img alt="Ormonde Jayne product page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPdpDesktop} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[286/4096] col-4 justify-self-stretch relative row-1 shrink-0" data-name="Landing Page - Mobile" data-node-id="26:832">
-            <img alt="Ormonde Jayne product page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageMobile1} />
+            <img alt="Ormonde Jayne product page design, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLandingPageMobile1} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1947,7 +1947,7 @@ function Frame8Desktop() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[1440/1723] relative shrink-0 w-full" data-name="Cart - Desktop" data-node-id="39:314">
-            <img alt="Ormonde Jayne cart page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCartDesktop} />
+            <img alt="Ormonde Jayne cart page design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCartDesktop} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1975,7 +1975,7 @@ function Frame1Desktop1() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[4096/3337] col-[1/span_4] justify-self-stretch relative row-1 shrink-0" data-name="Header, Footer, Navigation Components 1" data-node-id="41:338">
-            <img alt="Ormonde Jayne header, footer and navigation components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHeaderFooterNavigationComponents1} />
+            <img alt="Ormonde Jayne header, footer and navigation components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHeaderFooterNavigationComponents1} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -1989,7 +1989,7 @@ function Frame8Desktop1() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[1874/2688] relative shrink-0 w-full" data-name="Button and Card Components" data-node-id="41:332">
-            <img alt="Ormonde Jayne button and product card components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgButtonAndCardComponents} />
+            <img alt="Ormonde Jayne button and product card components" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgButtonAndCardComponents} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -2015,13 +2015,13 @@ function Frame1Desktop2() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(2,minmax(0,1fr))] grid-rows-[repeat(2,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[2160/3402] col-2 justify-self-stretch relative row-1 shrink-0" data-name="Typography" data-node-id="44:346">
-            <img alt="Ormonde Jayne digital typography styles" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgTypography} />
+            <img alt="Ormonde Jayne digital typography styles" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgTypography} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[2160/1506] col-1 justify-self-stretch relative row-1 shrink-0" data-name="Colour Palette" data-node-id="44:351">
-            <img alt="Ormonde Jayne digital colour palette" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgColourPalette} />
+            <img alt="Ormonde Jayne digital colour palette" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgColourPalette} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[2160/1758] col-1 justify-self-stretch relative row-2 shrink-0" data-name="Logo" data-node-id="44:360">
-            <img alt="Ormonde Jayne logo on light and dark backgrounds" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLogo} />
+            <img alt="Ormonde Jayne logo on light and dark backgrounds" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLogo} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -2046,10 +2046,10 @@ function Frame1Desktop3() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="gap-x-[32px] gap-y-[32px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] p-[32px] relative size-full">
           <div className="aspect-[1440/920] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="Engraving & Gift Modal - Desktop" data-node-id="44:369">
-            <img alt="Ormonde Jayne engraving and gift wrapping modal, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgEngravingGiftModalDesktop} />
+            <img alt="Ormonde Jayne engraving and gift wrapping modal, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgEngravingGiftModalDesktop} loading="lazy" decoding="async" />
           </div>
           <div className="aspect-[390/1500] col-4 justify-self-stretch relative row-1 shrink-0" data-name="Engraving & Gift Modal - Mobile" data-node-id="44:379">
-            <img alt="Ormonde Jayne engraving and gift wrapping modal, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgEngravingGiftModalMobile} />
+            <img alt="Ormonde Jayne engraving and gift wrapping modal, mobile" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgEngravingGiftModalMobile} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -2063,7 +2063,7 @@ function Frame8Desktop2() {
       <div className="overflow-clip rounded-[inherit] size-full">
         <div className="content-stretch flex flex-col items-start p-[32px] relative size-full">
           <div className="aspect-[1440/920] relative shrink-0 w-full" data-name="Book Modal - Desktop-1" data-node-id="44:384">
-            <img alt="Ormonde Jayne appointment booking modal with calendar, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBookModalDesktop1} />
+            <img alt="Ormonde Jayne appointment booking modal with calendar, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBookModalDesktop1} loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
