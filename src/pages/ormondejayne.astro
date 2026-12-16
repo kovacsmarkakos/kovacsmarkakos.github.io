@@ -7,6 +7,9 @@ import Chapter from '../components/case/Chapter.astro'
 import Gallery from '../components/case/Gallery.astro'
 import Panel from '../components/case/Panel.astro'
 import Shot from '../components/case/Shot.astro'
+import Point from '../components/case/Point.astro'
+import Subhead from '../components/case/Subhead.astro'
+import Bullets from '../components/case/Bullets.astro'
 
 import hero from '../assets/images/ormondejayne/hero.png'
 import homeDesktop from '../assets/images/ormondejayne/home-desktop.png'
@@ -129,48 +132,39 @@ import bookingModalDesktop from '../assets/images/ormondejayne/booking-modal-des
 
   <Chapter number={4} title="Key Design Decisions">
     <div class="flex flex-col gap-10">
-      <div class="flex flex-col gap-1">
-        <p class="lh-120 text-[15px] font-bold tracking-[-0.15px]">Unified Gifting &amp; Engraving Flow</p>
-        <p class="copy">
+      <Point title="Unified Gifting & Engraving Flow">
           I redesigned gifting and engraving into a single modal experience where users can select both services
           together, see a visual preview of the engraving, and edit their choices easily from both the product page and
           the cart. This simplification led to a significant increase in uptake of both services.
-        </p>
-      </div>
-      <div class="flex flex-col gap-1">
-        <p class="lh-120 text-[15px] font-bold tracking-[-0.15px]">Educating Without Overwhelming</p>
-        <p class="copy">
+      </Point>
+      <Point title="Educating Without Overwhelming">
           I introduced clear, scannable product information including strength and longevity indicators, as well as
           ingredient-led storytelling integrated into the layout, helping users understand the value of the products
           without compromising the premium feel.
-        </p>
-      </div>
-      <div class="flex flex-col gap-1">
-        <p class="lh-120 text-[15px] font-bold tracking-[-0.15px]">A More Confident Visual Language</p>
-        <p class="copy">
+      </Point>
+      <Point title="A More Confident Visual Language">
           Through typography, spacing, and layout, I created a more editorial and luxury feel. Custom components were
           designed to be reusable across the website, email campaigns, and marketing assets.
-        </p>
-      </div>
+      </Point>
     </div>
   </Chapter>
 
-  <Chapter number={5} title="Outcome" cells class="gap-y-16">
-    <div class="flex flex-col gap-8 self-start tablet:col-span-4 tablet:row-start-2">
-      <h3 class="lh-120 text-[22px] font-semibold tracking-[-0.22px]">Outcome</h3>
-      <ul class="copy list-disc">
-        <li class="ms-6 desktop:ms-[27px]">A more premium and distinctive ecommerce experience</li>
-        <li class="ms-6 desktop:ms-[27px]">Improved clarity and trust through educational content</li>
-        <li class="ms-6 desktop:ms-[27px]">Increased adoption of gifting and engraving services</li>
-        <li class="ms-6 desktop:ms-[27px]">A scalable UI system supporting future growth</li>
-      </ul>
-    </div>
-    <div class="flex flex-col gap-8 self-start tablet:col-span-4 tablet:row-start-2">
-      <h3 class="lh-120 text-[22px] font-semibold tracking-[-0.22px]">Reflection</h3>
-      <p class="copy">
+  <Chapter number={5} title="Outcome" cells class="gap-y-16" pad="tablet:pb-[120px] desktop:pb-[230px]">
+    <Subhead title="Outcome">
+      <Bullets
+        items={[
+          'A more premium and distinctive ecommerce experience',
+          'Improved clarity and trust through educational content',
+          'Increased adoption of gifting and engraving services',
+          'A scalable UI system supporting future growth',
+        ]}
+      />
+    </Subhead>
+    <Subhead title="Reflection">
+      <p>
         This project highlighted the importance of translating strong offline branding into digital experiences and
         showed how thoughtful UI decisions in high-intent ecommerce moments can directly impact commercial performance.
       </p>
-    </div>
+    </Subhead>
   </Chapter>
 </Base>

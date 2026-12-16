@@ -1,0 +1,11 @@
+---
+// A bulleted list of short points.
+interface Props {
+  items: string[]
+}
+const { items } = Astro.props
+---
+
+<ul class="list-disc">
+  {items.map((item) => <li class="ms-6 desktop:ms-[27px]">{item}</li>)}
+</ul>

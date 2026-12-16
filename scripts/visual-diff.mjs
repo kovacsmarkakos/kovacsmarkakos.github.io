@@ -29,8 +29,14 @@ async function capture(baseUrl, outDir) {
     for (const [name, path] of Object.entries(pages)) {
       if (only && !only.includes(name)) continue
       await page.goto(new URL(path, baseUrl).href, { waitUntil: 'load' })
-      const content = await page.evaluate(async () => {
+      // Load every image, lazy ones included, before the screenshot.
+      await page.evaluate(() => {
         for (const image of document.images) image.loading = 'eager'
+      })
+      await page.waitForFunction(() => [...document.images].every((image) => image.complete && image.naturalWidth > 0), null, {
+        timeout: 30_000,
+      })
+      const content = await page.evaluate(async () => {
         await Promise.all([...document.images].map((image) => image.decode().catch(() => {})))
         await document.fonts.ready
         window.scrollTo(0, 0)

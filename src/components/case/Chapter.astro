@@ -9,16 +9,16 @@ interface Props {
   title: string
   cells?: boolean
   class?: string // extra grid classes
+  pad?: string // bottom padding from tablet up; the last chapter defaults to more room
 }
-const { number, title, cells = false, class: gridClass } = Astro.props
-const last = number === 5
+const { number, title, cells = false, class: gridClass, pad } = Astro.props
 ---
 
 <section id={chapterIds[number - 1]} tabindex="-1" class="w-full scroll-mt-12 rule-t tablet:scroll-mt-[92px] desktop:scroll-mt-0 desktop:rule-l">
   <div
     class:list={[
       'flex flex-col items-center gap-8 px-5 pt-8 pb-20 tablet:px-8',
-      last ? 'tablet:pb-[120px] desktop:pb-[230px]' : 'desktop:pb-[120px]',
+      pad ?? (number === 5 ? 'tablet:pb-[120px]' : 'desktop:pb-[120px]'),
     ]}
   >
     <div class:list={['grid w-full max-w-[1280px] grid-cols-1 gap-8 tablet:grid-cols-8', gridClass]}>
