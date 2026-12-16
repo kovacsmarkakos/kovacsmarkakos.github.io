@@ -1,0 +1,23 @@
+---
+// A text link with a small superscript-style marker after it ("Intro 01", "View work +", "Visit live ⇗").
+// Hovering dims the label and turns the marker orange.
+interface Props {
+  href: string
+  label: string
+  mark: string
+  external?: boolean
+  class?: string
+}
+const { href, label, mark, external = href.startsWith('http') || href.startsWith('mailto:'), class: className } = Astro.props
+---
+
+<a
+  href={href}
+  class:list={['group/link flex items-start whitespace-nowrap', className]}
+  target={external ? '_blank' : undefined}
+  rel={external ? 'noopener noreferrer' : undefined}
+>
+  <span class="lh-120 group-hover/link:text-muted group-focus-visible/link:text-muted">{label}</span>
+  <span aria-hidden="true" class="lh-120 text-[10px] tracking-[-0.2px] text-muted group-hover/link:text-accent group-focus-visible/link:text-accent">{mark}</span>
+  {external && !href.startsWith('mailto:') && <span class="sr-only"> (opens in new tab)</span>}
+</a>

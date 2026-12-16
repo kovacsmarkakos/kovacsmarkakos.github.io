@@ -14,16 +14,20 @@ import pixelmatch from 'pixelmatch'
 
 const pages = { home: '/', ormondejayne: '/ormondejayne', bmwexcellenceclub: '/bmwexcellenceclub', bramley: '/bramley' }
 const widths = [375, 600, 800, 1024, 1280, 1440]
+// Limit a run with PAGES=home,bramley
+const only = process.env.PAGES?.split(',')
 const [command, ...args] = process.argv.slice(2)
 
 async function capture(baseUrl, outDir) {
   await mkdir(outDir, { recursive: true })
-  const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL ?? 'msedge' })
+  // Grayscale text antialiasing: Windows LCD smoothing depends on compositing details, not on the design.
+  const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL ?? 'msedge', args: ['--disable-lcd-text'] })
   for (const width of widths) {
     // Reduced motion skips the scroll-in animation, so every element is captured at rest.
     const context = await browser.newContext({ viewport: { width, height: 900 }, deviceScaleFactor: 1, reducedMotion: 'reduce' })
     const page = await context.newPage()
     for (const [name, path] of Object.entries(pages)) {
+      if (only && !only.includes(name)) continue
       await page.goto(new URL(path, baseUrl).href, { waitUntil: 'load' })
       const content = await page.evaluate(async () => {
         for (const image of document.images) image.loading = 'eager'
@@ -59,7 +63,7 @@ function padded(png, width, height) {
 async function compare(baselineDir, candidateDir, diffDir) {
   await mkdir(diffDir, { recursive: true })
   let failed = false
-  for (const file of (await readdir(baselineDir)).filter((name) => name.endsWith('.png')).sort()) {
+  for (const file of (await readdir(baselineDir)).filter((name) => name.endsWith('.png') && (!only || only.includes(name.split('-')[0]))).sort()) {
     const key = file.replace('.png', '')
     const issues = []
     const baseline = PNG.sync.read(await readFile(join(baselineDir, file)))
@@ -83,9 +87,18 @@ async function compare(baselineDir, candidateDir, diffDir) {
 
     const before = JSON.parse(await readFile(join(baselineDir, `${key}.json`), 'utf8'))
     const after = JSON.parse(await readFile(join(candidateDir, `${key}.json`), 'utf8'))
-    if (before.text !== after.text) issues.push('text differs')
-    if (before.links.join('\n') !== after.links.join('\n')) issues.push('links differ')
-    if (before.ids.join() !== after.ids.join()) issues.push(`ids ${before.ids.join()} -> ${after.ids.join()}`)
+    // Blank lines, target="_self" and ids inside inline SVGs are markup noise, not content.
+    const lines = (text) => text.split('\n').map((line) => line.trim()).filter(Boolean)
+    const links = (list) => list.map((link) => link.replace(/ _self$/, ''))
+    const ids = (list) => list.filter((id) => id !== 'root' && id !== 'Vector' && !id.includes(':'))
+    const [textBefore, textAfter] = [lines(before.text), lines(after.text)]
+    // Reading order can legitimately change where the old layout listed elements out of visual order.
+    if (textBefore.join('\n') !== textAfter.join('\n'))
+      issues.push([...textBefore].sort().join() === [...textAfter].sort().join() ? 'text order differs' : 'text differs')
+    const [linksBefore, linksAfter] = [links(before.links), links(after.links)]
+    if (linksBefore.join() !== linksAfter.join())
+      issues.push([...linksBefore].sort().join() === [...linksAfter].sort().join() ? 'link order differs' : 'links differ')
+    if (ids(before.ids).join() !== ids(after.ids).join()) issues.push(`ids ${ids(before.ids).join()} -> ${ids(after.ids).join()}`)
     if (after.images.some((image) => image.broken)) issues.push('broken images')
     if (after.scrollWidth > Number(key.split('-').pop())) issues.push(`horizontal overflow ${after.scrollWidth}`)
     if (issues.length) failed = true
