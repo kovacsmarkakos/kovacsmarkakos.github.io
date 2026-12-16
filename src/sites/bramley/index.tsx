@@ -329,7 +329,7 @@ function ContentMobile6() {
 
 function Frame1Mobile1() {
   return (
-    <div className="bg-[#e0e0e0] col-1 gap-x-[16px] gap-y-[16px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] h-[480px] justify-self-start overflow-clip p-[16px] relative row-2 self-start shrink-0 w-[335px]" data-node-id="2017:4045">
+    <div className="bg-[#e0e0e0] col-1 gap-x-[16px] gap-y-[16px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[repeat(1,minmax(0,1fr))] h-[480px] justify-self-stretch overflow-clip p-[16px] relative row-2 self-start shrink-0" data-node-id="2017:4045">
       <div className="aspect-[2746/4096] col-[1/span_3] justify-self-stretch relative row-1 shrink-0" data-name="image 13" data-node-id="2024:759">
         <img alt="Bramley for Business trade homepage design, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage13} />
       </div>
@@ -342,8 +342,8 @@ function Frame1Mobile1() {
 
 function Frame8Mobile1() {
   return (
-    <div className="col-1 content-stretch flex flex-col items-start justify-self-end overflow-clip p-[16px] relative row-3 self-start shrink-0 w-[335px]" style={{ backgroundImage: "linear-gradient(90deg, rgb(224, 224, 224) 0%, rgb(224, 224, 224) 100%), linear-gradient(90deg, rgb(255, 252, 247) 0%, rgb(255, 252, 247) 100%)" }} data-node-id="2017:4047">
-      <div className="h-[250px] relative shrink-0 w-[304px]" data-name="image 18" data-node-id="2024:1929">
+    <div className="col-1 content-stretch flex flex-col items-start justify-self-stretch overflow-clip p-[16px] relative row-3 self-start shrink-0" style={{ backgroundImage: "linear-gradient(90deg, rgb(224, 224, 224) 0%, rgb(224, 224, 224) 100%), linear-gradient(90deg, rgb(255, 252, 247) 0%, rgb(255, 252, 247) 100%)" }} data-node-id="2017:4047">
+      <div className="aspect-[3840/3160] relative shrink-0 w-full" data-name="image 18" data-node-id="2024:1929">
         <img alt="Bramley for Business account dashboard, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage18} />
       </div>
     </div>
@@ -364,7 +364,7 @@ function ContentMobile7() {
 
 function Frame1Mobile2() {
   return (
-    <div className="bg-[#e0e0e0] col-1 gap-x-[16px] gap-y-[16px] grid grid-cols-[repeat(8,minmax(0,1fr))] grid-rows-[repeat(1,fit-content(100%))] justify-self-start overflow-clip p-[16px] relative row-2 self-start shrink-0 w-[654px]" data-node-id="2024:799">
+    <div className="bg-[#e0e0e0] col-1 gap-x-[16px] gap-y-[16px] grid grid-cols-[repeat(8,minmax(0,1fr))] grid-rows-[repeat(1,fit-content(100%))] justify-self-stretch overflow-clip p-[16px] relative row-2 self-start shrink-0" data-node-id="2024:799">
       <div className="aspect-[2402/4096] col-[1/span_4] justify-self-stretch relative row-1 shrink-0" data-name="image 15" data-node-id="2024:1924">
         <img alt="Bramley for Business trade ordering page with product grid, desktop" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage15} />
       </div>
