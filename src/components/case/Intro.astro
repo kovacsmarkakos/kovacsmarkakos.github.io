@@ -1,0 +1,25 @@
+---
+// Case-study title with "About project" and "Visit live" links beside it (below it on phones).
+import LabelLink from '../LabelLink.astro'
+
+interface Props {
+  title: string
+  live: string
+}
+const { title, live } = Astro.props
+const size = 'text-[13px] tracking-[-0.26px] desktop:text-[15px] desktop:tracking-[-0.3px]'
+---
+
+<section class="w-full desktop:rule-l">
+  <div class="flex flex-col items-center px-5 pt-8 pb-20 tablet:px-8 desktop:pb-[120px]">
+    <div class="grid w-full max-w-[1280px] grid-cols-1 gap-8 tablet:grid-cols-8">
+      <h1 class="self-start lh-110 text-[30px] tracking-[-0.3px] tablet:col-span-5 tablet:text-[45px] tablet:tracking-[-0.45px] desktop:text-[60px] desktop:tracking-[-0.6px]">
+        {title}
+      </h1>
+      <div class="flex flex-col items-start gap-3 tablet:col-span-3 desktop:col-span-2 desktop:col-start-7 desktop:justify-center">
+        <LabelLink href="#overview" label="About project" mark="+" class:list={['w-full tablet:w-auto', size]} />
+        <LabelLink href={live} label="Visit live" mark="⇗" class={size} />
+      </div>
+    </div>
+  </div>
+</section>

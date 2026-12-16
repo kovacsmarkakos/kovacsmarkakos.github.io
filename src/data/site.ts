@@ -10,3 +10,6 @@ export const sections = [
   { label: 'Work', id: 'work' },
   { label: 'Contact', id: 'contact' },
 ]
+
+// Every case study has the same five chapters, in this order.
+export const chapterIds = ['overview', 'the-challenge', 'what-i-did', 'design-approach', 'outcome'] as const

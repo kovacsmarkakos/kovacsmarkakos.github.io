@@ -1,0 +1,41 @@
+---
+// A numbered case-study chapter ("01 Overview"). From tablet up the heading takes the left half of an
+// 8-column grid and the default slot the right half; on phones everything stacks. With `cells`, the
+// slot's children are placed in the grid directly. The `after` slot holds full-width image galleries.
+import { chapterIds } from '../../data/site'
+
+interface Props {
+  number: 1 | 2 | 3 | 4 | 5
+  title: string
+  cells?: boolean
+  class?: string // extra grid classes
+}
+const { number, title, cells = false, class: gridClass } = Astro.props
+const last = number === 5
+---
+
+<section id={chapterIds[number - 1]} tabindex="-1" class="w-full scroll-mt-12 rule-t tablet:scroll-mt-[92px] desktop:scroll-mt-0 desktop:rule-l">
+  <div
+    class:list={[
+      'flex flex-col items-center gap-8 px-5 pt-8 pb-20 tablet:px-8',
+      last ? 'tablet:pb-[120px] desktop:pb-[230px]' : 'desktop:pb-[120px]',
+    ]}
+  >
+    <div class:list={['grid w-full max-w-[1280px] grid-cols-1 gap-8 tablet:grid-cols-8', gridClass]}>
+      <h2 class="self-start leading-0 text-[30px] tracking-[-0.3px] tablet:col-span-4 tablet:text-[45px] tablet:tracking-[-0.45px] desktop:text-[60px] desktop:tracking-[-0.6px]">
+        <span class="lh-110 text-accent">0{number}</span>
+        <span class="lh-110">{` ${title}`}</span>
+      </h2>
+      {
+        cells ? (
+          <slot />
+        ) : (
+          <div class="self-start tablet:col-span-4">
+            <slot />
+          </div>
+        )
+      }
+    </div>
+    <slot name="after" />
+  </div>
+</section>

@@ -39,6 +39,17 @@
   line-height: round(nearest, 1.2em, 1px);
 }
 
+/* Body copy: 16px grey, 18px on desktop. */
+@utility copy {
+  font-size: 16px;
+  line-height: round(nearest, 1.2em, 1px);
+  color: var(--color-muted);
+  @variant desktop {
+    font-size: 18px;
+    letter-spacing: -0.18px;
+  }
+}
+
 /* 1px divider lines drawn inside the box, so they never change the layout. Combine freely. */
 @utility rule-t {
   --rule-t: inset 0 1px 0 var(--color-rule);

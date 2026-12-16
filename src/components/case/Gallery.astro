@@ -1,0 +1,12 @@
+---
+// A captioned group of image panels in the 8-column grid. Panels place themselves.
+interface Props {
+  title: string
+}
+const { title } = Astro.props
+---
+
+<div data-appear="160" class="grid w-full max-w-[1280px] grid-cols-1 gap-8 pt-10 tablet:grid-cols-8">
+  <h3 class="lh-120 text-[16px] tablet:col-span-8 desktop:text-[18px] desktop:tracking-[-0.18px]">{title}</h3>
+  <slot />
+</div>

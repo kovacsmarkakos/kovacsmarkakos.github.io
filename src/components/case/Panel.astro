@@ -1,0 +1,20 @@
+---
+// A grey panel holding screenshots. `grid` lays shots out on a 4-column grid; `stack` shows one shot at
+// full width. `class` sets the panel's place and height in the gallery; `inner` replaces the layout.
+interface Props {
+  layout?: 'grid' | 'stack'
+  class?: string
+  inner?: string
+}
+const { layout = 'grid', class: className, inner } = Astro.props
+const layouts = {
+  grid: 'grid grid-cols-4 content-start gap-4 p-4 tablet:gap-8 tablet:p-8',
+  stack: 'flex flex-col items-start p-4 tablet:p-8',
+}
+---
+
+<div class:list={['relative overflow-clip bg-panel', className]}>
+  <div class:list={['size-full', inner ?? layouts[layout]]}>
+    <slot />
+  </div>
+</div>
