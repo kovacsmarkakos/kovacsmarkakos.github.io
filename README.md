@@ -66,6 +66,8 @@ Set `PAGES=home,bramley` to capture only some pages. Keep the screenshots outsid
 
 Deploy `dist/` at the origin root on any static host. Each route is its own HTML file (`/bramley` is `bramley.html`), so direct visits work without a single-page-app fallback; the host should serve `404.html` for unknown paths. The pages keep the original `noindex, nofollow`; change that only if you want the site indexed.
 
+Live at https://kovacsmarkakos.github.io. Every push to `main` builds and deploys through `.github/workflows/deploy.yml` (GitHub Pages, source: GitHub Actions).
+
 ## Design references
 
 `reference/designs/` holds the original Figma Sites screenshots and layout trees at 375, 800 and 1280 px, and `reference/manifest.json` maps them to pages. They are for comparison only and are not served.

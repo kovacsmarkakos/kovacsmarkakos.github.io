@@ -13,6 +13,7 @@ const sharp = {
 
 export default defineConfig({
   // Static HTML, one file per page (/ormondejayne -> ormondejayne.html), so any static host serves the routes as-is.
+  site: 'https://kovacsmarkakos.github.io',
   output: 'static',
   trailingSlash: 'never',
   build: { format: 'file' },
